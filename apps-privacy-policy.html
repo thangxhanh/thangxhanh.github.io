@@ -1,14 +1,17 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en" data-lang="en"
   data-title-en="Privacy Policy – ManhThang Apps"
   data-title-vi="Chính sách quyền riêng tư – Ứng dụng ManhThang"
-  data-desc-en="How ManhThang's utility apps handle the files you convert and other information: no accounts, no ads, files deleted right after conversion."
-  data-desc-vi="Cách các ứng dụng tiện ích của ManhThang xử lý tệp bạn chuyển đổi và các thông tin khác: không tài khoản, không quảng cáo, tệp bị xoá ngay sau khi chuyển đổi.">
+  data-desc-en="How the apps ManhThang publishes on Google Play collect, use, share and protect information — Google Drive backup, ads, statistics, crash reports, file conversion — and how to delete it."
+  data-desc-vi="Cách các ứng dụng ManhThang phát hành trên Google Play thu thập, sử dụng, chia sẻ và bảo vệ thông tin — sao lưu Google Drive, quảng cáo, thống kê, báo lỗi, chuyển đổi tệp — và cách xoá dữ liệu.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy – ManhThang Apps</title>
-<meta name="description" content="How ManhThang's utility apps handle the files you convert and other information: no accounts, no ads, files deleted right after conversion.">
+<meta name="description" content="How the apps ManhThang publishes on Google Play collect, use, share and protect information — Google Drive backup, ads, statistics, crash reports, file conversion — and how to delete it.">
 <meta name="theme-color" content="#0a0c12">
 <link rel="canonical" href="https://thangxhanh.github.io/apps-privacy-policy.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -61,29 +64,35 @@
 <div lang="en">
   <span class="kicker">ManhThang · Apps</span>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 28 November 2026</p>
-  <p class="intro">This policy explains how the utility apps published by ManhThang (“we”, “us”) handle your files and other information. It applies to every ManhThang app that links to this page from its store listing or its settings. If an app works differently, it has its own privacy policy, and that policy applies to it instead.</p>
+  <p class="updated">Last updated: 29 November 2026</p>
+  <p class="intro">This policy explains how the apps published on Google Play by the developer “ManhThang” (“we”, “us”) collect, use, share and protect information. It applies to every ManhThang app that links to this page from its store listing or from inside the app. Our apps do different things, so most sections below start with “If an app…”: a section applies only to apps that have that feature. Our games, and any app that links to a different policy, follow that policy instead.</p>
 
   <ul class="glance">
-    <li><b>No account</b><span>We never ask for your name, email address or phone number.</span></li>
-    <li><b>Your files, only to convert</b><span>A file leaves your phone only when you ask to convert or preview it, and it is deleted right after.</span></li>
-    <li><b>No ads, no ad tracking</b><span>Our utility apps show no ads and do not read your Advertising ID.</span></li>
     <li><b>Nothing is sold</b><span>We do not sell, rent or trade your information.</span></li>
-    <li><b>You stay in control</b><span>Uninstall to remove what is on your phone, or email us to delete what we hold.</span></li>
+    <li><b>Only what a feature needs</b><span>An app collects information only for features it has and that you use.</span></li>
+    <li><b>Optional stays optional</b><span>Backup to your Google Drive is your choice, and in-app settings let you turn off what is optional.</span></li>
+    <li><b>Delete any time</b><span>Delete your data in the app or in your Google Drive settings, even without the app. <a href="delete-account.html">See how</a>.</span></li>
+    <li><b>A real person answers</b><span>Write to <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> with any question.</span></li>
   </ul>
 
   <nav class="toc" aria-label="Contents">
     <p>Contents</p>
     <ol>
       <li><a href="#en-who">Who we are</a></li>
-      <li><a href="#en-files">Files you convert</a></li>
-      <li><a href="#en-other">Other information we collect</a></li>
+      <li><a href="#en-which">Which app does what</a></li>
       <li><a href="#en-device">Information kept on your phone</a></li>
+      <li><a href="#en-signin">If an app connects to your Google account</a></li>
+      <li><a href="#en-sync">If an app backs up to your Google Drive</a></li>
+      <li><a href="#en-files">If an app converts files on our servers</a></li>
+      <li><a href="#en-ads">If an app shows ads</a></li>
+      <li><a href="#en-stats">Usage statistics and crash reports</a></li>
+      <li><a href="#en-other">Other features an app may use</a></li>
       <li><a href="#en-permissions">Permissions</a></li>
       <li><a href="#en-services">Services we use</a></li>
       <li><a href="#en-purposes">Why we use information</a></li>
       <li><a href="#en-sharing">Sharing</a></li>
       <li><a href="#en-where">Where information is processed</a></li>
+      <li><a href="#en-retention">Keeping and deleting information</a></li>
       <li><a href="#en-security">Security</a></li>
       <li><a href="#en-children">Children</a></li>
       <li><a href="#en-rights">Your rights and choices</a></li>
@@ -94,93 +103,154 @@
 
   <article class="prose">
     <h2 id="en-who"><span class="no">1.</span>Who we are</h2>
-    <p>ManhThang is an independent developer based in Vietnam who publishes apps on Google Play under the name “ManhThang”. We decide how the information described here is used, which makes us the controller under laws such as the EU General Data Protection Regulation (GDPR) and Vietnam’s Personal Data Protection Law. You can reach us at <a href="mailto:lumanhthangvblcvn@gmail.com">lumanhthangvblcvn@gmail.com</a>.</p>
+    <p>ManhThang is an independent developer based in Vietnam who publishes apps on Google Play under the developer name “ManhThang”. We decide how the information described here is used, which makes us the controller under laws such as the EU General Data Protection Regulation (GDPR) and Vietnam’s Personal Data Protection Law. You can reach us at <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
 
-    <h2 id="en-files"><span class="no">2.</span>Files you convert</h2>
+    <h2 id="en-which"><span class="no">2.</span>Which app does what</h2>
+    <p>This page describes every kind of information that any of our apps collects, how it is used and how long it is kept. Each app uses only the features it needs, so a single app usually does only part of what is described here.</p>
+    <ul>
+      <li><strong>Google Play listing.</strong> Each app’s listing has a <em>Data safety</em> section that shows which of the information below that app collects and why.</li>
+      <li><strong>Inside the app.</strong> The app’s settings show the optional features it has, such as Google Drive backup, usage statistics, crash reports and ad privacy options, and let you turn them off or change your choice.</li>
+    </ul>
+    <p>If an app starts using a kind of information that this page does not describe yet, we update this page before the app does so.</p>
+
+    <h2 id="en-device"><span class="no">3.</span>Information kept on your phone</h2>
+    <p>What you create in an app, such as your records, notes, settings, history (including file names) and counts of free uses, is stored in the app’s private storage on your phone. Unless you turn on a feature described below that sends it somewhere, it stays there and we never receive it.</p>
+    <ul>
+      <li><strong>Files you export or save.</strong> Spreadsheets, images or converted files are created on your phone and saved where you choose, for example Downloads, or sent to the app you pick when you share them. We do not receive them.</li>
+      <li><strong>Android backup.</strong> If you have turned on Android backup, Android may copy the app’s data to your own Google account. That backup belongs to you and we cannot access it.</li>
+      <li><strong>Removing it.</strong> Uninstalling the app or clearing its data in Android settings removes everything stored inside it. Files you exported or saved elsewhere stay until you delete them.</li>
+    </ul>
+
+    <h2 id="en-signin"><span class="no">4.</span>If an app connects to your Google account</h2>
+    <ul>
+      <li><strong>Why.</strong> Only to save a backup in your own Google Drive (see section 5). Our apps have no accounts or passwords of their own, and connecting is optional.</li>
+      <li><strong>What the app may access.</strong> You sign in through Google and choose whether to allow access. The app asks only for its own hidden folder in your Google Drive, which it can read and write. It cannot see, open or change any other file in your Drive. The app may show your Google email address and profile picture so you know which account is connected.</li>
+      <li><strong>What we receive.</strong> Nothing. The permission Google grants stays on your phone and is used only by the app on that phone. Your email address, the permission and your Drive content never reach our servers.</li>
+      <li><strong>Disconnecting.</strong> Use the option in the app, or remove the app under <em>Third-party apps &amp; services</em> in your Google account (<a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>).</li>
+    </ul>
+
+    <h2 id="en-sync"><span class="no">5.</span>If an app backs up or syncs to your Google Drive</h2>
+    <ul>
+      <li><strong>Your choice.</strong> Backup is optional and off until you connect your Google account and turn it on. Without it, your data stays only on your phone.</li>
+      <li><strong>What is saved and where.</strong> A copy of what you entered in the app, for example work records, shifts, notes, pay settings and amounts you typed in, together with a random ID for each installation so the app can merge data from more than one phone. It is saved as a file in the app’s hidden folder in <em>your own</em> Google Drive. The upload goes straight from your phone to Google; it does not pass through our servers.</li>
+      <li><strong>Who can read it.</strong> Only you, through the app on your phones, and Google, which stores it under your Google account’s terms and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We cannot access it.</li>
+      <li><strong>Storage space.</strong> The backup is small and counts toward your Google account storage. If your storage is full, the app tells you the backup could not be saved; your data on the phone is not affected.</li>
+      <li><strong>How long.</strong> Until you delete it: use the option in the app, or delete the app’s hidden data in Google Drive settings, which works without the app (see <a href="delete-account.html">Delete your data</a>). Uninstalling the app does not delete the backup in your Drive.</li>
+    </ul>
+
+    <h2 id="en-files"><span class="no">6.</span>If an app converts or previews files on our servers</h2>
     <ul>
       <li><strong>When a file is sent.</strong> Only after you pick a file and tap a button such as Convert, Open or Preview. We never scan or upload other files on your phone. If you pick an archive (for example a ZIP file), it is unpacked on your phone and only the file you choose inside it is uploaded.</li>
       <li><strong>Where it goes.</strong> Over an encrypted connection (HTTPS) to our own conversion servers on Google Cloud in Singapore. No other company converts, receives or reads your files.</li>
       <li><strong>Who looks at it.</strong> Nobody. Processing is fully automated. We do not open or read your files, and we never use them for advertising, for building profiles or to train AI models.</li>
       <li><strong>How long it is kept.</strong> The file you upload is deleted as soon as processing finishes. The result is deleted as soon as your phone has downloaded it, and if you cancel, both are deleted at once. Anything that is never collected is removed automatically, normally within 24 hours and no later than 48 hours (storage clean-up can run a little late).</li>
       <li><strong>File names.</strong> Your file’s name travels with the upload so the result can keep the same name. We do not store it or write it to our logs.</li>
-      <li><strong>Job record.</strong> While a conversion runs we keep a small record with its status, the options you chose, the file’s type and size, a fingerprint of its content (a hash, which cannot be turned back into the file) and your hashed device code (see section 3). It is deleted automatically after 24 hours. If a file is too heavy to convert, we keep only its fingerprint for 24 hours so the app can warn you if you try it again.</li>
+      <li><strong>Job record.</strong> While a conversion runs we keep a small record with its status, the options you chose, the file’s type and size, a fingerprint of its content (a hash, which cannot be turned back into the file) and your hashed device code (see section 9). It is deleted automatically after 24 hours. If a file is too heavy to convert, we keep only its fingerprint for 24 hours so the app can warn you if you try it again.</li>
       <li><strong>What is inside your files.</strong> Files can contain names, coordinates or other details (for example a map file or a document). We use the content only to produce the result you asked for, and coordinates are never used to locate you.</li>
       <li><strong>Your part.</strong> Please upload only files you have the right to use. If a file contains other people’s personal data, you decide what is in it; we process it only to convert it for you.</li>
     </ul>
 
-    <h2 id="en-other"><span class="no">3.</span>Other information we collect</h2>
-    <p>Which of these an app uses depends on its features. None of them includes your name, your files or your Advertising ID.</p>
+    <h2 id="en-ads"><span class="no">7.</span>If an app shows ads</h2>
+    <ul>
+      <li><strong>Who serves them.</strong> Free versions of some apps show ads from Google AdMob, such as banners, full-screen ads, rewarded ads and ads when the app opens.</li>
+      <li><strong>What Google receives.</strong> To show ads, measure them and prevent fraud, Google may collect your device’s Advertising ID, IP address, device and app information (such as model, Android version, language and app version) and how you interact with ads. Google uses this as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</li>
+      <li><strong>What Google does not receive from us.</strong> The content you enter in the app, your synced data and your files are never sent to ad networks.</li>
+      <li><strong>Your consent.</strong> Where the law requires it (for example in the European Economic Area, the United Kingdom, Switzerland and some US states), the app shows Google’s consent form (User Messaging Platform) before personalised ads are used. You can change your choice later from the ad privacy option in the app’s settings. If you do not consent, ads may still be shown without personalisation, and some information is still used for measurement, frequency limits and fraud prevention.</li>
+      <li><strong>More control.</strong> You can reset or delete your Advertising ID in Android settings (Settings › Privacy › Ads, or Settings › Google › Ads). An ad-free paid version, where an app offers one, shows no ads.</li>
+    </ul>
+
+    <h2 id="en-stats"><span class="no">8.</span>Usage statistics and crash reports</h2>
+    <h3>If an app uses usage statistics (Firebase Analytics)</h3>
+    <ul>
+      <li><strong>What.</strong> Events such as screens opened, features used (for example a record saved, a file converted or a report viewed), sign-in, error codes and purchases, plus an app instance ID, device model, Android version, language and country (estimated from the IP address). We never send the content you enter, such as amounts, notes or file names; where a number matters, we send only a broad range.</li>
+      <li><strong>Why.</strong> To see which features work and where problems happen. We switch off Analytics’ advertising features: Analytics data is not used for ad personalisation and Analytics does not collect your Advertising ID.</li>
+      <li><strong>How long.</strong> Up to 14 months in Google Analytics. Reports we export for analysis do not identify you directly.</li>
+      <li><strong>Turning it off.</strong> If the app has a setting for it (for example under Settings › Data and privacy), you can turn it off there.</li>
+    </ul>
+    <h3>If an app sends crash reports (Firebase Crashlytics)</h3>
+    <ul>
+      <li><strong>What.</strong> When the app crashes or hits a serious error: the technical details of the error (a stack trace), device model, Android and app version, the time and a Firebase installation ID. Crash reports do not include what you entered in the app, such as hours, amounts, notes, email addresses or files.</li>
+      <li><strong>Why and how long.</strong> To find and fix bugs. Google keeps crash reports for 90 days.</li>
+      <li><strong>Turning it off.</strong> If the app has a setting for it, you can turn it off there.</li>
+    </ul>
+
+    <h2 id="en-other"><span class="no">9.</span>Other features an app may use</h2>
+    <p>None of these includes your name, your files or the content you enter in the app.</p>
     <div class="table-wrap">
       <table>
-        <tr><th>Information</th><th>Why we use it</th><th>How long we keep it</th></tr>
-        <tr><td>Hashed device code</td><td>A one-way code made on your phone from the Android ID and the app’s package name, then hashed again on our server. It cannot be turned back into your Android ID and differs from app to app. We use it to count the free uses an app includes, so they are not reset by reinstalling.</td><td>Until 12 months after it was last used</td></tr>
-        <tr><td>Purchase and integrity checks</td><td>A Google Play Integrity token with each request and, if you have a paid plan, your Google Play purchase token. They confirm that requests come from a genuine copy of the app and let us check your plan with Google. We keep only the result of each check, never the tokens.</td><td>Check results: 30 days</td></tr>
-        <tr><td>Server logs</td><td>IP address, time, the address requested, app version and the type of device or software making the request. Used to run the service, stop abuse and fix errors.</td><td>About 30 days</td></tr>
-        <tr><td>Feedback you send in the app</td><td>Your message plus the app version, language, file type, error code and plan type, so we can answer and improve the app. Never your file or its name.</td><td>As long as it helps us improve the app; ask us and we will delete it</td></tr>
-        <tr><td>App usage (Firebase Analytics)</td><td>Events such as screens opened, conversions started, finished or failed, file sizes and durations in broad ranges, and purchases; plus an app instance ID, device model, Android version, language and country (estimated from the IP address). Used to see which features work and where errors happen.</td><td>Up to 14 months in Google Analytics; reports we export for analysis do not identify you directly</td></tr>
-        <tr><td>Notification token (Firebase Cloud Messaging)</td><td>Lets us send occasional announcements, such as an important update. We do not store the token ourselves.</td><td>Managed by Google until you uninstall</td></tr>
-        <tr><td>Remote settings (Firebase Remote Config)</td><td>An app instance ID, used to deliver settings such as the server address without an app update.</td><td>Managed by Google</td></tr>
-        <tr><td>Plan status (Google Play Billing)</td><td>Unlocks paid features. Payments are handled entirely by Google Play; we never receive your card details.</td><td>Managed by Google Play</td></tr>
-        <tr><td>Emails you send us</td><td>Replying to you.</td><td>As long as needed to handle your request</td></tr>
+        <tr><th>Feature</th><th>What and why</th><th>How long we keep it</th></tr>
+        <tr><td>Notifications</td><td>Reminders an app schedules on your phone (for example a reminder to log your day) never leave your phone. If an app sends announcements from us, such as an important update, Firebase Cloud Messaging gives it a notification token; we do not store the token ourselves. You can turn notifications off in Android settings.</td><td>Token: managed by Google until you uninstall</td></tr>
+        <tr><td>Remote settings (Firebase Remote Config)</td><td>A Firebase installation ID, used to deliver settings without an app update, such as a server address, public-holiday calendars, how often ads appear, or whether a feature is switched on.</td><td>Managed by Google</td></tr>
+        <tr><td>Purchases (Google Play Billing)</td><td>Unlocks a one-time purchase or subscription. Payments are handled entirely by Google Play; we never receive your card details. Most apps check your purchase with Google Play on your phone. Apps that use our servers send the purchase token to our server so it can check your plan with Google; we keep only the result of that check.</td><td>Check results: 30 days. Your order history stays with Google Play</td></tr>
+        <tr><td>Integrity checks (Google Play Integrity)</td><td>A token sent with requests to our servers that confirms they come from a genuine copy of the app, to stop abuse. We keep only the result, never the token.</td><td>Check results: 30 days</td></tr>
+        <tr><td>Hashed device code</td><td>If an app counts free uses on our servers: a one-way code made on your phone from the Android ID and the app’s package name, then hashed again on our server. It cannot be turned back into your Android ID and differs from app to app. It stops free uses from being reset by reinstalling.</td><td>Until 12 months after it was last used</td></tr>
+        <tr><td>Server logs</td><td>If an app talks to our own servers: IP address, time, the address requested, app version and the type of device or software making the request. Used to run the service, stop abuse and fix errors.</td><td>About 30 days</td></tr>
+        <tr><td>Feedback you send in the app</td><td>Your message plus technical details such as the app version, language, error code and plan type, so we can answer and improve the app.</td><td>As long as it helps us improve the app; ask us and we will delete it</td></tr>
+        <tr><td>Emails you send us</td><td>Replying to you and handling your request.</td><td>As long as needed to handle your request</td></tr>
       </table>
     </div>
-    <p><strong>We do not collect</strong> your name, phone number, contacts, photos or other files you did not pick, precise location, Advertising ID, or any account or password.</p>
+    <p><strong>We do not collect</strong> your phone number, contacts, photos or files you did not pick, or your precise location.</p>
 
-    <h2 id="en-device"><span class="no">4.</span>Information kept on your phone</h2>
-    <p>Your conversion history (including file names), your settings and the count of free uses are stored inside the app. Results you save go to a folder you can see, such as Downloads. If you have turned on Android backup, Android may include the app’s data in your own Google account backup; that backup belongs to you and we cannot access it. Uninstalling the app or clearing its data removes everything stored inside it. Results saved to Downloads stay until you delete them.</p>
+    <h2 id="en-permissions"><span class="no">10.</span>Permissions</h2>
+    <p>Our apps ask only for the Android permissions their features need. These can include internet access and network status; permission to show notifications (Android 13 and later); in apps with ads or usage statistics, the Advertising ID permission and Android’s ad-services (Privacy Sandbox) permissions added by Google’s libraries; Google Play Billing; and Google Play Install Referrer, which tells the app which store page or campaign it was installed from. Apps that offer Google sign-in include Android’s Credential Manager, which declares a biometric permission for passkeys; our apps do not read your fingerprint or face data.</p>
+    <p>We do not ask for location, contacts, camera, microphone or storage access unless a feature clearly needs it, and we will describe that use here first. You pick files with Android’s own file picker. Each app’s Google Play listing shows its full list of permissions.</p>
 
-    <h2 id="en-permissions"><span class="no">5.</span>Permissions</h2>
-    <p>Our utility apps ask only for internet access, network status and, on Android 13 and later, permission to show notifications (for example, “your file is ready”). They do not ask for storage permission: you pick files with Android’s own file picker, and results are saved through Android’s media store. You can turn notifications off at any time in Android settings.</p>
-
-    <h2 id="en-services"><span class="no">6.</span>Services we use</h2>
+    <h2 id="en-services"><span class="no">11.</span>Services we use</h2>
     <p>An app may use only some of these. We do not use any third-party file conversion service.</p>
     <div class="table-wrap">
       <table>
         <tr><th>Provider</th><th>Used for</th><th>Their privacy information</th></tr>
-        <tr><td>Google Cloud</td><td>Hosting our conversion servers, job records and logs (Cloud Run, Cloud Storage, Firestore, Cloud Tasks, Cloud Logging, BigQuery)</td><td><a href="https://cloud.google.com/terms/cloud-privacy-notice">Google Cloud Privacy Notice</a></td></tr>
-        <tr><td>Google Firebase</td><td>Usage statistics, notifications and remote settings (Analytics, Cloud Messaging, Remote Config)</td><td><a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></td></tr>
-        <tr><td>Google Play</td><td>Purchases, app integrity checks and update prompts (Billing, Play Integrity, In-app Updates)</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+        <tr><td>Google Cloud</td><td>Hosting our servers, job records and logs (Cloud Run, Cloud Storage, Firestore, Cloud Tasks, Cloud Logging, BigQuery)</td><td><a href="https://cloud.google.com/terms/cloud-privacy-notice">Google Cloud Privacy Notice</a></td></tr>
+        <tr><td>Google Firebase</td><td>Usage statistics, crash reports, remote settings and notifications (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td><a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></td></tr>
+        <tr><td>Google Play</td><td>Purchases, integrity checks, update prompts and install source (Billing, Play Integrity, In-app Updates, Install Referrer)</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+        <tr><td>Google Drive and Google sign-in</td><td>Backups you choose to save in your own Google Drive; Google stores them under your Google account, not on our behalf</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+        <tr><td>Google AdMob and User Messaging Platform</td><td>Showing and measuring ads, and asking for ad consent where required</td><td><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></td></tr>
       </table>
     </div>
 
-    <h2 id="en-purposes"><span class="no">7.</span>Why we use information</h2>
+    <h2 id="en-purposes"><span class="no">12.</span>Why we use information</h2>
     <ul>
-      <li><strong>To provide what you ask for:</strong> converting and previewing files, and unlocking features you paid for.</li>
+      <li><strong>To provide what you ask for:</strong> backing up your data to your Google Drive when you ask, converting and previewing files, unlocking features you paid for, and sending reminders you set.</li>
       <li><strong>To keep the service safe and fair:</strong> integrity checks, server logs and counting free uses.</li>
-      <li><strong>To improve the apps:</strong> usage statistics and feedback.</li>
+      <li><strong>To improve the apps:</strong> usage statistics, crash reports and feedback.</li>
+      <li><strong>To fund free versions:</strong> showing ads in apps that have them.</li>
       <li><strong>To talk to you:</strong> answering emails and sending occasional announcements.</li>
     </ul>
-    <p>Depending on the law that applies to you, we rely on the need to provide the service you requested, on our legitimate interest in keeping it secure and improving it, on legal obligations, and on your consent where consent is required. Where we rely on consent, you can withdraw it at any time; this does not affect what was done before.</p>
+    <p>Depending on the law that applies to you, we rely on the need to provide the service you requested, on our legitimate interest in keeping it secure and improving it, on legal obligations, and on your consent where consent is required (for example for personalised ads and, under Vietnamese law, for processing your personal data). Where we rely on consent, you can withdraw it at any time; this does not affect what was done before.</p>
 
-    <h2 id="en-sharing"><span class="no">8.</span>Sharing</h2>
-    <p>We do not sell, rent or trade your information, and we do not share it for advertising. The providers in section 6 process information on our behalf under their own terms. We may disclose information if the law requires it, or to protect the rights and safety of users and the service. If an app is ever transferred to another developer, this policy continues to apply to information collected before the transfer.</p>
+    <h2 id="en-sharing"><span class="no">13.</span>Sharing</h2>
+    <p>We do not sell, rent or trade your information. The providers in section 11 process information on our behalf under their own terms. In apps with ads, Google also uses the ad information described in section 7 for its own purposes under its own policy. We may disclose information if the law requires it, or to protect the rights and safety of users and the service. If an app is ever transferred to another developer, this policy continues to apply to information collected before the transfer.</p>
 
-    <h2 id="en-where"><span class="no">9.</span>Where information is processed</h2>
-    <p>Our servers and stored records are in Google Cloud’s Singapore region. Google may process analytics and other service data in the United States and other countries, using safeguards such as standard contractual clauses.</p>
+    <h2 id="en-where"><span class="no">14.</span>Where information is processed</h2>
+    <p>Our servers and the job records of file conversions are in Google Cloud’s Singapore region. If you are in Vietnam, this means files you send for conversion are processed outside Vietnam. Backups in your Google Drive are stored by Google with the rest of your Google account data, under your agreement with Google; we do not choose where. Google may process usage statistics, crash reports, ad data and other service data in the United States and other countries, using safeguards such as standard contractual clauses.</p>
 
-    <h2 id="en-security"><span class="no">10.</span>Security</h2>
-    <p>All connections use HTTPS. Storage is private, encrypted at rest by Google Cloud and closed to public access. Only the developer can access the systems, and server keys are kept in a secret manager. No system is perfectly secure, so we keep as little as possible, for as short a time as possible.</p>
+    <h2 id="en-retention"><span class="no">15.</span>Keeping and deleting information</h2>
+    <p>We keep information only as long as each section above says, then delete it or keep it only in a form that does not identify you. To delete your data, use the option inside the app or follow <a href="delete-account.html">Delete your data</a>, which also lists what is deleted and what may be kept. Deleted data can stay in Google’s encrypted backups for a limited time before it is cleared.</p>
 
-    <h2 id="en-children"><span class="no">11.</span>Children</h2>
-    <p>Our utility apps are made for adults and professionals and are not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has sent us information through one of our apps, contact us and we will delete it.</p>
+    <h2 id="en-security"><span class="no">16.</span>Security</h2>
+    <p>All connections use HTTPS. Stored data is private, encrypted at rest by Google Cloud and closed to public access. Backups in your Google Drive are protected by your Google account, and we have no access to them. Only the developer can access the systems, and server keys are kept in a secret manager. No system is perfectly secure, so we keep as little as possible, for as short a time as possible.</p>
 
-    <h2 id="en-rights"><span class="no">12.</span>Your rights and choices</h2>
+    <h2 id="en-children"><span class="no">17.</span>Children</h2>
+    <p>Our apps are not directed at children under 13, and ads in our apps are not aimed at children. We do not knowingly collect personal information from children. If you believe a child has sent us information through one of our apps, contact us and we will delete it.</p>
+
+    <h2 id="en-rights"><span class="no">18.</span>Your rights and choices</h2>
     <p>Depending on where you live, you may have the right to be informed, to access, correct or delete your information, to restrict or object to its use, to receive a copy of it, to withdraw consent, and to complain to a data protection authority.</p>
     <ul>
       <li><strong>European Economic Area, United Kingdom, Switzerland:</strong> you have the GDPR rights above and can complain to your local supervisory authority.</li>
-      <li><strong>California and other US states:</strong> we do not sell or “share” personal information for cross-context behavioural advertising, and we do not use sensitive personal information to infer characteristics about you.</li>
+      <li><strong>California and other US states:</strong> we do not sell personal information for money and do not use sensitive personal information to infer characteristics about you. In apps with ads, personalised ads may count as “sharing” for targeted advertising under some state laws; you can opt out through the app’s ad privacy option or by deleting your Advertising ID.</li>
       <li><strong>Vietnam:</strong> under the Personal Data Protection Law, you can ask to access, correct, delete or restrict your data and withdraw your consent. We handle requests within the time limits the law sets.</li>
     </ul>
-    <p><strong>How to make a request:</strong> email <a href="mailto:lumanhthangvblcvn@gmail.com">lumanhthangvblcvn@gmail.com</a> with the app’s name and what you would like us to do. Because our apps have no accounts, it helps to include your device model and roughly when you used the app; we may ask for details so we can find the right data. We acknowledge requests promptly and complete them within the time the law that applies to you allows, and within 30 days at the latest.</p>
-    <p><strong>Choices you can make right away:</strong> uninstall the app to remove what is stored on your phone; turn off notifications in Android settings; cancel a subscription in Google Play › Payments &amp; subscriptions.</p>
+    <p><strong>How to make a request:</strong> email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> with the app’s name and what you would like us to do. We do not hold the backups in your Google Drive, so you delete those yourself (see <a href="delete-account.html">Delete your data</a>). For data on our servers, include your device model and roughly when you used the app; we may ask for details so we can find the right data. We acknowledge requests promptly and complete them within the time the law that applies to you allows, and within 30 days at the latest.</p>
+    <p><strong>Choices you can make right away:</strong> delete the Google Drive backup or disconnect your Google account in the app; turn off usage statistics or crash reports in the app’s settings where offered; change your ad choice in the app’s ad privacy option; reset or delete your Advertising ID in Android settings; turn off notifications in Android settings; uninstall the app to remove what is stored on your phone; cancel a subscription in Google Play › Payments &amp; subscriptions.</p>
 
-    <h2 id="en-changes"><span class="no">13.</span>Changes to this policy</h2>
-    <p>We update this policy when our apps or the law change, for example when an app starts using a new service. The date at the top shows the current version. If a change is significant, we will also mention it in the app or in its release notes.</p>
+    <h2 id="en-changes"><span class="no">19.</span>Changes to this policy</h2>
+    <p>We update this policy when our apps or the law change, for example when an app starts using a new kind of information or service. The date at the top shows the current version. If a change is significant, we will also mention it in the app or in its release notes.</p>
 
     <div class="contact-card" id="en-contact">
-      <h2><span class="no">14.</span>Contact</h2>
+      <h2><span class="no">20.</span>Contact</h2>
       <p>ManhThang · Vietnam</p>
-      <p>Email: <a href="mailto:lumanhthangvblcvn@gmail.com">lumanhthangvblcvn@gmail.com</a></p>
+      <p>Email: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+      <p>Want to delete your data? See <a href="delete-account.html">Delete your data</a>.</p>
       <p>Looking for our games? They have their own policy: <a href="privacy-policy.html">Privacy Policy – ManhThang Games</a>.</p>
     </div>
   </article>
@@ -190,29 +260,35 @@
 <div lang="vi">
   <span class="kicker">ManhThang · Ứng dụng</span>
   <h1>Chính sách quyền riêng tư</h1>
-  <p class="updated">Cập nhật lần cuối: 28/11/2026</p>
-  <p class="intro">Chính sách này giải thích cách các ứng dụng tiện ích do ManhThang (“chúng tôi”) phát hành xử lý tệp và các thông tin khác của bạn. Chính sách áp dụng cho mọi ứng dụng của ManhThang có dẫn liên kết tới trang này từ trang cửa hàng hoặc phần cài đặt trong ứng dụng. Ứng dụng nào hoạt động khác đi sẽ có chính sách riêng, và chính sách riêng đó được áp dụng thay cho trang này.</p>
+  <p class="updated">Cập nhật lần cuối: 29/11/2026</p>
+  <p class="intro">Chính sách này giải thích cách các ứng dụng do nhà phát triển “ManhThang” (“chúng tôi”) phát hành trên Google Play thu thập, sử dụng, chia sẻ và bảo vệ thông tin. Chính sách áp dụng cho mọi ứng dụng của ManhThang có dẫn liên kết tới trang này từ trang cửa hàng hoặc từ bên trong ứng dụng. Mỗi ứng dụng làm những việc khác nhau, nên phần lớn các mục dưới đây mở đầu bằng “Nếu ứng dụng…”: mục đó chỉ áp dụng cho ứng dụng có tính năng tương ứng. Game của chúng tôi, và ứng dụng nào dẫn tới một chính sách khác, áp dụng chính sách đó.</p>
 
   <ul class="glance">
-    <li><b>Không cần tài khoản</b><span>Chúng tôi không bao giờ hỏi tên, email hay số điện thoại của bạn.</span></li>
-    <li><b>Tệp chỉ dùng để chuyển đổi</b><span>Tệp chỉ rời điện thoại khi bạn yêu cầu chuyển đổi hoặc xem trước, và bị xoá ngay sau đó.</span></li>
-    <li><b>Không quảng cáo, không theo dõi quảng cáo</b><span>Ứng dụng tiện ích của chúng tôi không hiện quảng cáo và không đọc mã nhận dạng quảng cáo.</span></li>
     <li><b>Không bán dữ liệu</b><span>Chúng tôi không bán, cho thuê hay trao đổi thông tin của bạn.</span></li>
-    <li><b>Bạn luôn làm chủ</b><span>Gỡ ứng dụng để xoá dữ liệu trên máy, hoặc email cho chúng tôi để xoá phần chúng tôi đang giữ.</span></li>
+    <li><b>Chỉ thu điều tính năng cần</b><span>Ứng dụng chỉ thu thông tin cho những tính năng nó có và bạn đang dùng.</span></li>
+    <li><b>Tuỳ chọn là tuỳ bạn</b><span>Sao lưu vào Google Drive của bạn do bạn quyết định, phần cài đặt trong ứng dụng cho phép tắt những gì không bắt buộc.</span></li>
+    <li><b>Xoá bất cứ lúc nào</b><span>Xoá dữ liệu ngay trong ứng dụng hoặc trong cài đặt Google Drive, kể cả khi đã gỡ ứng dụng. <a href="delete-account.html">Xem cách làm</a>.</span></li>
+    <li><b>Có người thật trả lời</b><span>Mọi câu hỏi xin gửi tới <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</span></li>
   </ul>
 
   <nav class="toc" aria-label="Mục lục">
     <p>Mục lục</p>
     <ol>
       <li><a href="#vi-who">Chúng tôi là ai</a></li>
-      <li><a href="#vi-files">Tệp bạn chuyển đổi</a></li>
-      <li><a href="#vi-other">Thông tin khác chúng tôi thu thập</a></li>
-      <li><a href="#vi-device">Thông tin chỉ lưu trên điện thoại</a></li>
+      <li><a href="#vi-which">Ứng dụng nào làm gì</a></li>
+      <li><a href="#vi-device">Thông tin lưu trên điện thoại</a></li>
+      <li><a href="#vi-signin">Nếu ứng dụng kết nối tài khoản Google</a></li>
+      <li><a href="#vi-sync">Nếu ứng dụng sao lưu vào Google Drive</a></li>
+      <li><a href="#vi-files">Nếu ứng dụng chuyển đổi tệp trên máy chủ</a></li>
+      <li><a href="#vi-ads">Nếu ứng dụng hiện quảng cáo</a></li>
+      <li><a href="#vi-stats">Thống kê sử dụng và báo cáo lỗi</a></li>
+      <li><a href="#vi-other">Các tính năng khác ứng dụng có thể dùng</a></li>
       <li><a href="#vi-permissions">Quyền truy cập</a></li>
       <li><a href="#vi-services">Dịch vụ chúng tôi dùng</a></li>
       <li><a href="#vi-purposes">Mục đích sử dụng thông tin</a></li>
       <li><a href="#vi-sharing">Chia sẻ thông tin</a></li>
       <li><a href="#vi-where">Nơi xử lý thông tin</a></li>
+      <li><a href="#vi-retention">Lưu giữ và xoá thông tin</a></li>
       <li><a href="#vi-security">Bảo mật</a></li>
       <li><a href="#vi-children">Trẻ em</a></li>
       <li><a href="#vi-rights">Quyền và lựa chọn của bạn</a></li>
@@ -223,93 +299,154 @@
 
   <article class="prose">
     <h2 id="vi-who"><span class="no">1.</span>Chúng tôi là ai</h2>
-    <p>ManhThang là nhà phát triển độc lập tại Việt Nam, phát hành ứng dụng trên Google Play dưới tên “ManhThang”. Chúng tôi quyết định cách sử dụng các thông tin nêu trong chính sách này, tức là bên kiểm soát dữ liệu theo các luật như Quy định chung về bảo vệ dữ liệu của EU (GDPR) và Luật Bảo vệ dữ liệu cá nhân của Việt Nam. Liên hệ: <a href="mailto:lumanhthangvblcvn@gmail.com">lumanhthangvblcvn@gmail.com</a>.</p>
+    <p>ManhThang là nhà phát triển độc lập tại Việt Nam, phát hành ứng dụng trên Google Play dưới tên nhà phát triển “ManhThang”. Chúng tôi quyết định cách sử dụng các thông tin nêu trong chính sách này, tức là bên kiểm soát dữ liệu theo các luật như Quy định chung về bảo vệ dữ liệu của EU (GDPR) và Luật Bảo vệ dữ liệu cá nhân của Việt Nam. Liên hệ: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
 
-    <h2 id="vi-files"><span class="no">2.</span>Tệp bạn chuyển đổi</h2>
+    <h2 id="vi-which"><span class="no">2.</span>Ứng dụng nào làm gì</h2>
+    <p>Trang này mô tả mọi loại thông tin mà bất kỳ ứng dụng nào của chúng tôi thu thập, cách sử dụng và thời gian lưu giữ. Mỗi ứng dụng chỉ dùng những tính năng nó cần, nên một ứng dụng thường chỉ làm một phần những gì mô tả ở đây.</p>
+    <ul>
+      <li><strong>Trang Google Play của ứng dụng.</strong> Mục <em>An toàn dữ liệu</em> (Data safety) cho biết ứng dụng đó thu thập những thông tin nào trong số dưới đây và để làm gì.</li>
+      <li><strong>Bên trong ứng dụng.</strong> Phần cài đặt cho biết ứng dụng có những tính năng tuỳ chọn nào, như sao lưu Google Drive, thống kê sử dụng, báo cáo lỗi và tuỳ chọn quyền riêng tư quảng cáo, và cho phép bạn tắt hoặc đổi lựa chọn.</li>
+    </ul>
+    <p>Nếu một ứng dụng bắt đầu dùng loại thông tin mà trang này chưa mô tả, chúng tôi cập nhật trang này trước khi ứng dụng làm vậy.</p>
+
+    <h2 id="vi-device"><span class="no">3.</span>Thông tin lưu trên điện thoại</h2>
+    <p>Những gì bạn tạo trong ứng dụng, như bản ghi, ghi chú, cài đặt, lịch sử (gồm tên tệp) và số lượt miễn phí đã dùng, được lưu trong bộ nhớ riêng của ứng dụng trên điện thoại. Trừ khi bạn bật một tính năng nêu bên dưới có gửi dữ liệu đi, dữ liệu nằm yên ở đó và chúng tôi không bao giờ nhận được.</p>
+    <ul>
+      <li><strong>Tệp bạn xuất hoặc lưu.</strong> Bảng tính, hình ảnh hay tệp đã chuyển đổi được tạo trên điện thoại và lưu vào nơi bạn chọn, ví dụ Downloads, hoặc gửi tới ứng dụng bạn chọn khi chia sẻ. Chúng tôi không nhận được các tệp này.</li>
+      <li><strong>Sao lưu Android.</strong> Nếu bạn bật sao lưu của Android, Android có thể sao chép dữ liệu của ứng dụng vào tài khoản Google của chính bạn. Bản sao lưu đó thuộc về bạn và chúng tôi không truy cập được.</li>
+      <li><strong>Xoá dữ liệu.</strong> Gỡ ứng dụng hoặc xoá dữ liệu ứng dụng trong cài đặt Android sẽ xoá mọi thứ lưu bên trong nó. Các tệp bạn đã xuất hoặc lưu ra ngoài vẫn còn cho tới khi bạn tự xoá.</li>
+    </ul>
+
+    <h2 id="vi-signin"><span class="no">4.</span>Nếu ứng dụng kết nối tài khoản Google</h2>
+    <ul>
+      <li><strong>Để làm gì.</strong> Chỉ để lưu bản sao lưu vào Google Drive của chính bạn (xem mục 5). Ứng dụng của chúng tôi không có tài khoản hay mật khẩu riêng, và việc kết nối là tuỳ chọn.</li>
+      <li><strong>Ứng dụng được truy cập những gì.</strong> Bạn đăng nhập qua Google và tự chọn có cho phép hay không. Ứng dụng chỉ xin quyền với thư mục ẩn của riêng nó trong Google Drive của bạn, nơi nó đọc và ghi được. Ứng dụng không thấy, không mở và không sửa được bất kỳ tệp nào khác trong Drive. Ứng dụng có thể hiện email và ảnh đại diện Google để bạn biết đang kết nối tài khoản nào.</li>
+      <li><strong>Chúng tôi nhận được gì.</strong> Không gì cả. Quyền Google cấp nằm trên điện thoại của bạn và chỉ ứng dụng trên điện thoại đó dùng. Email, quyền truy cập và nội dung Drive của bạn không bao giờ tới máy chủ của chúng tôi.</li>
+      <li><strong>Ngắt kết nối.</strong> Dùng tuỳ chọn trong ứng dụng, hoặc gỡ ứng dụng khỏi mục <em>Ứng dụng và dịch vụ của bên thứ ba</em> trong tài khoản Google (<a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>).</li>
+    </ul>
+
+    <h2 id="vi-sync"><span class="no">5.</span>Nếu ứng dụng sao lưu hoặc đồng bộ vào Google Drive</h2>
+    <ul>
+      <li><strong>Do bạn chọn.</strong> Sao lưu là tuỳ chọn và chỉ chạy khi bạn kết nối tài khoản Google và bật lên. Không bật thì dữ liệu chỉ nằm trên điện thoại của bạn.</li>
+      <li><strong>Lưu những gì, ở đâu.</strong> Bản sao những gì bạn nhập trong ứng dụng, ví dụ ngày công, ca làm, ghi chú, cài đặt lương và số tiền bạn tự nhập, kèm một mã ngẫu nhiên cho mỗi bản cài đặt để ứng dụng gộp dữ liệu từ nhiều điện thoại. Bản sao được lưu thành tệp trong thư mục ẩn của ứng dụng trong Google Drive <em>của chính bạn</em>. Dữ liệu đi thẳng từ điện thoại tới Google, không qua máy chủ của chúng tôi.</li>
+      <li><strong>Ai đọc được.</strong> Chỉ bạn, qua ứng dụng trên điện thoại của bạn, và Google, bên lưu trữ theo điều khoản tài khoản Google của bạn và <a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a>. Chúng tôi không truy cập được.</li>
+      <li><strong>Dung lượng.</strong> Bản sao lưu rất nhỏ và tính vào dung lượng tài khoản Google của bạn. Nếu bộ nhớ đầy, ứng dụng sẽ báo chưa sao lưu được; dữ liệu trên điện thoại không bị ảnh hưởng.</li>
+      <li><strong>Giữ trong bao lâu.</strong> Cho tới khi bạn xoá: dùng tuỳ chọn trong ứng dụng, hoặc xoá dữ liệu ẩn của ứng dụng trong cài đặt Google Drive, cách này không cần ứng dụng (xem <a href="delete-account.html">Xoá dữ liệu</a>). Gỡ ứng dụng không xoá bản sao lưu trong Drive.</li>
+    </ul>
+
+    <h2 id="vi-files"><span class="no">6.</span>Nếu ứng dụng chuyển đổi hoặc xem trước tệp trên máy chủ</h2>
     <ul>
       <li><strong>Khi nào tệp được gửi đi.</strong> Chỉ sau khi bạn chọn tệp và bấm một nút như Chuyển đổi, Mở hoặc Xem trước. Chúng tôi không bao giờ quét hay tải lên các tệp khác trên điện thoại. Nếu bạn chọn một tệp nén (ví dụ ZIP), tệp được giải nén ngay trên điện thoại và chỉ tệp bạn chọn bên trong mới được tải lên.</li>
       <li><strong>Tệp đi đâu.</strong> Qua kết nối mã hoá (HTTPS) tới máy chủ chuyển đổi của riêng chúng tôi trên Google Cloud, đặt tại Singapore. Không có công ty nào khác chuyển đổi, nhận hay đọc tệp của bạn.</li>
       <li><strong>Ai xem tệp.</strong> Không ai cả. Việc xử lý hoàn toàn tự động. Chúng tôi không mở hay đọc tệp của bạn, và không bao giờ dùng tệp để quảng cáo, lập hồ sơ người dùng hay huấn luyện mô hình AI.</li>
       <li><strong>Giữ trong bao lâu.</strong> Tệp bạn tải lên bị xoá ngay khi xử lý xong. Kết quả bị xoá ngay khi điện thoại của bạn đã tải về; nếu bạn huỷ, cả hai bị xoá lập tức. Những gì không được tải về sẽ tự động bị xoá, thường trong vòng 24 giờ và chậm nhất là 48 giờ (việc dọn kho lưu trữ đôi khi chạy trễ một chút).</li>
       <li><strong>Tên tệp.</strong> Tên tệp được gửi kèm khi tải lên để kết quả giữ nguyên tên. Chúng tôi không lưu tên tệp và không ghi tên tệp vào nhật ký.</li>
-      <li><strong>Bản ghi tác vụ.</strong> Trong lúc chuyển đổi, chúng tôi giữ một bản ghi nhỏ gồm trạng thái, các tuỳ chọn bạn chọn, loại và dung lượng tệp, dấu vân tay nội dung tệp (một mã băm, không thể dựng lại thành tệp) và mã thiết bị đã băm của bạn (xem mục 3). Bản ghi tự động bị xoá sau 24 giờ. Nếu tệp quá nặng để chuyển đổi, chúng tôi chỉ giữ dấu vân tay của tệp trong 24 giờ để ứng dụng báo trước nếu bạn thử lại.</li>
+      <li><strong>Bản ghi tác vụ.</strong> Trong lúc chuyển đổi, chúng tôi giữ một bản ghi nhỏ gồm trạng thái, các tuỳ chọn bạn chọn, loại và dung lượng tệp, dấu vân tay nội dung tệp (một mã băm, không thể dựng lại thành tệp) và mã thiết bị đã băm của bạn (xem mục 9). Bản ghi tự động bị xoá sau 24 giờ. Nếu tệp quá nặng để chuyển đổi, chúng tôi chỉ giữ dấu vân tay của tệp trong 24 giờ để ứng dụng báo trước nếu bạn thử lại.</li>
       <li><strong>Nội dung bên trong tệp.</strong> Tệp có thể chứa tên người, toạ độ hoặc chi tiết khác (ví dụ tệp bản đồ hay tài liệu). Chúng tôi chỉ dùng nội dung để tạo ra kết quả bạn yêu cầu, và không bao giờ dùng toạ độ để xác định vị trí của bạn.</li>
       <li><strong>Phần của bạn.</strong> Vui lòng chỉ tải lên những tệp bạn có quyền sử dụng. Nếu tệp chứa dữ liệu cá nhân của người khác, bạn là người quyết định nội dung đó; chúng tôi chỉ xử lý để chuyển đổi giúp bạn.</li>
     </ul>
 
-    <h2 id="vi-other"><span class="no">3.</span>Thông tin khác chúng tôi thu thập</h2>
-    <p>Mỗi ứng dụng dùng những mục nào tuỳ theo tính năng của nó. Không mục nào chứa tên của bạn, tệp của bạn hay mã nhận dạng quảng cáo.</p>
+    <h2 id="vi-ads"><span class="no">7.</span>Nếu ứng dụng hiện quảng cáo</h2>
+    <ul>
+      <li><strong>Ai cung cấp quảng cáo.</strong> Bản miễn phí của một số ứng dụng hiện quảng cáo của Google AdMob, như banner, quảng cáo toàn màn hình, quảng cáo có thưởng và quảng cáo khi mở ứng dụng.</li>
+      <li><strong>Google nhận được gì.</strong> Để hiện quảng cáo, đo hiệu quả và chống gian lận, Google có thể thu mã nhận dạng quảng cáo (Advertising ID) của thiết bị, địa chỉ IP, thông tin thiết bị và ứng dụng (như dòng máy, phiên bản Android, ngôn ngữ, phiên bản ứng dụng) và cách bạn tương tác với quảng cáo. Google sử dụng các thông tin này như mô tả tại <a href="https://policies.google.com/technologies/partner-sites?hl=vi">Cách Google sử dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của Google</a>.</li>
+      <li><strong>Google không nhận từ chúng tôi.</strong> Nội dung bạn nhập trong ứng dụng, dữ liệu đồng bộ và tệp của bạn không bao giờ được gửi cho mạng quảng cáo.</li>
+      <li><strong>Sự đồng ý của bạn.</strong> Ở nơi luật yêu cầu (ví dụ Khu vực kinh tế châu Âu, Vương quốc Anh, Thuỵ Sĩ và một số bang của Hoa Kỳ), ứng dụng hiện hộp hỏi ý kiến của Google (User Messaging Platform) trước khi dùng quảng cáo cá nhân hoá. Bạn có thể đổi lựa chọn sau đó ở mục tuỳ chọn quyền riêng tư quảng cáo trong cài đặt của ứng dụng. Nếu bạn không đồng ý, quảng cáo vẫn có thể hiện nhưng không cá nhân hoá, và một số thông tin vẫn được dùng để đo lường, giới hạn tần suất và chống gian lận.</li>
+      <li><strong>Kiểm soát thêm.</strong> Bạn có thể đặt lại hoặc xoá mã nhận dạng quảng cáo trong cài đặt Android (Cài đặt › Quyền riêng tư › Quảng cáo, hoặc Cài đặt › Google › Quảng cáo). Bản trả phí không quảng cáo, nếu ứng dụng có, sẽ không hiện quảng cáo.</li>
+    </ul>
+
+    <h2 id="vi-stats"><span class="no">8.</span>Thống kê sử dụng và báo cáo lỗi</h2>
+    <h3>Nếu ứng dụng dùng thống kê sử dụng (Firebase Analytics)</h3>
+    <ul>
+      <li><strong>Những gì.</strong> Các sự kiện như mở màn hình, dùng tính năng (ví dụ lưu một bản ghi, chuyển đổi một tệp hay xem báo cáo), đăng nhập, mã lỗi và giao dịch mua; kèm mã cài đặt ứng dụng, dòng máy, phiên bản Android, ngôn ngữ và quốc gia (ước tính từ địa chỉ IP). Chúng tôi không bao giờ gửi nội dung bạn nhập, như số tiền, ghi chú hay tên tệp; khi cần một con số, chúng tôi chỉ gửi khoảng giá trị rộng.</li>
+      <li><strong>Để làm gì.</strong> Biết tính năng nào hoạt động tốt và lỗi xảy ra ở đâu. Chúng tôi tắt các tính năng quảng cáo của Analytics: dữ liệu Analytics không dùng để cá nhân hoá quảng cáo và Analytics không thu mã nhận dạng quảng cáo của bạn.</li>
+      <li><strong>Giữ trong bao lâu.</strong> Tối đa 14 tháng trong Google Analytics. Báo cáo chúng tôi xuất ra để phân tích không trực tiếp nhận diện bạn.</li>
+      <li><strong>Tắt đi.</strong> Nếu ứng dụng có công tắc cho việc này (ví dụ ở Cài đặt › Dữ liệu và quyền riêng tư), bạn có thể tắt ở đó.</li>
+    </ul>
+    <h3>Nếu ứng dụng gửi báo cáo lỗi (Firebase Crashlytics)</h3>
+    <ul>
+      <li><strong>Những gì.</strong> Khi ứng dụng bị dừng đột ngột hoặc gặp lỗi nghiêm trọng: chi tiết kỹ thuật của lỗi (stack trace), dòng máy, phiên bản Android và ứng dụng, thời điểm và mã cài đặt Firebase. Báo cáo lỗi không chứa những gì bạn nhập trong ứng dụng, như giờ làm, số tiền, ghi chú, địa chỉ email hay tệp.</li>
+      <li><strong>Để làm gì, giữ bao lâu.</strong> Tìm và sửa lỗi. Google giữ báo cáo lỗi trong 90 ngày.</li>
+      <li><strong>Tắt đi.</strong> Nếu ứng dụng có công tắc cho việc này, bạn có thể tắt ở đó.</li>
+    </ul>
+
+    <h2 id="vi-other"><span class="no">9.</span>Các tính năng khác ứng dụng có thể dùng</h2>
+    <p>Không mục nào chứa tên, tệp hay nội dung bạn nhập trong ứng dụng.</p>
     <div class="table-wrap">
       <table>
-        <tr><th>Thông tin</th><th>Dùng để làm gì</th><th>Giữ trong bao lâu</th></tr>
-        <tr><td>Mã thiết bị đã băm</td><td>Mã một chiều tạo trên điện thoại từ Android ID và tên gói của ứng dụng, rồi được băm thêm lần nữa trên máy chủ. Mã này không thể đảo ngược thành Android ID và khác nhau giữa các ứng dụng. Chúng tôi dùng nó để đếm số lượt miễn phí của ứng dụng, để lượt miễn phí không bị đặt lại khi cài lại ứng dụng.</td><td>Đến 12 tháng sau lần dùng gần nhất</td></tr>
-        <tr><td>Kiểm tra giao dịch mua và tính toàn vẹn</td><td>Mỗi yêu cầu kèm một mã Google Play Integrity và, nếu bạn dùng gói trả phí, mã giao dịch mua trên Google Play. Các mã này xác nhận yêu cầu đến từ bản ứng dụng chính hãng và giúp chúng tôi kiểm tra gói của bạn với Google. Chúng tôi chỉ giữ kết quả kiểm tra, không bao giờ lưu các mã đó.</td><td>Kết quả kiểm tra: 30 ngày</td></tr>
-        <tr><td>Nhật ký máy chủ</td><td>Địa chỉ IP, thời gian, địa chỉ được gọi, phiên bản ứng dụng và loại thiết bị hoặc phần mềm gửi yêu cầu. Dùng để vận hành dịch vụ, chặn lạm dụng và sửa lỗi.</td><td>Khoảng 30 ngày</td></tr>
-        <tr><td>Góp ý bạn gửi trong ứng dụng</td><td>Nội dung góp ý kèm phiên bản ứng dụng, ngôn ngữ, loại tệp, mã lỗi và loại gói, để chúng tôi trả lời và cải thiện ứng dụng. Không bao giờ gồm tệp hay tên tệp.</td><td>Chừng nào còn giúp cải thiện ứng dụng; bạn yêu cầu thì chúng tôi xoá</td></tr>
-        <tr><td>Thống kê sử dụng (Firebase Analytics)</td><td>Các sự kiện như mở màn hình, bắt đầu, hoàn tất hoặc lỗi khi chuyển đổi, dung lượng tệp và thời gian xử lý theo khoảng rộng, giao dịch mua; kèm mã cài đặt ứng dụng, dòng máy, phiên bản Android, ngôn ngữ và quốc gia (ước tính từ địa chỉ IP). Dùng để biết tính năng nào hoạt động tốt và lỗi xảy ra ở đâu.</td><td>Tối đa 14 tháng trong Google Analytics; báo cáo chúng tôi xuất ra để phân tích không trực tiếp nhận diện bạn</td></tr>
-        <tr><td>Mã nhận thông báo (Firebase Cloud Messaging)</td><td>Để gửi thông báo thỉnh thoảng, ví dụ khi có bản cập nhật quan trọng. Chúng tôi không tự lưu mã này.</td><td>Google quản lý cho tới khi bạn gỡ ứng dụng</td></tr>
-        <tr><td>Cài đặt từ xa (Firebase Remote Config)</td><td>Mã cài đặt ứng dụng, dùng để gửi các thiết lập như địa chỉ máy chủ mà không cần cập nhật ứng dụng.</td><td>Google quản lý</td></tr>
-        <tr><td>Trạng thái gói (Google Play Billing)</td><td>Mở khoá tính năng trả phí. Việc thanh toán do Google Play xử lý hoàn toàn; chúng tôi không bao giờ nhận thông tin thẻ của bạn.</td><td>Google Play quản lý</td></tr>
-        <tr><td>Email bạn gửi cho chúng tôi</td><td>Để trả lời bạn.</td><td>Chừng nào còn cần để xử lý yêu cầu của bạn</td></tr>
+        <tr><th>Tính năng</th><th>Những gì và để làm gì</th><th>Giữ trong bao lâu</th></tr>
+        <tr><td>Thông báo</td><td>Lời nhắc mà ứng dụng tự hẹn giờ trên điện thoại (ví dụ nhắc ghi ngày công) không rời khỏi điện thoại. Nếu ứng dụng nhận thông báo từ chúng tôi, như khi có bản cập nhật quan trọng, Firebase Cloud Messaging cấp cho ứng dụng một mã nhận thông báo; chúng tôi không tự lưu mã này. Bạn có thể tắt thông báo trong cài đặt Android.</td><td>Mã nhận thông báo: Google quản lý cho tới khi bạn gỡ ứng dụng</td></tr>
+        <tr><td>Cài đặt từ xa (Firebase Remote Config)</td><td>Mã cài đặt Firebase, dùng để gửi thiết lập mà không cần cập nhật ứng dụng, như địa chỉ máy chủ, lịch nghỉ lễ, tần suất quảng cáo hay việc bật một tính năng.</td><td>Google quản lý</td></tr>
+        <tr><td>Mua trong ứng dụng (Google Play Billing)</td><td>Mở khoá giao dịch mua một lần hoặc gói thuê bao. Việc thanh toán do Google Play xử lý hoàn toàn; chúng tôi không bao giờ nhận thông tin thẻ của bạn. Phần lớn ứng dụng kiểm tra giao dịch với Google Play ngay trên điện thoại. Ứng dụng có dùng máy chủ của chúng tôi sẽ gửi mã giao dịch lên máy chủ để kiểm tra gói của bạn với Google; chúng tôi chỉ giữ kết quả kiểm tra.</td><td>Kết quả kiểm tra: 30 ngày. Lịch sử đơn hàng do Google Play giữ</td></tr>
+        <tr><td>Kiểm tra tính toàn vẹn (Google Play Integrity)</td><td>Một mã gửi kèm yêu cầu tới máy chủ của chúng tôi, xác nhận yêu cầu đến từ bản ứng dụng chính hãng, để chặn lạm dụng. Chúng tôi chỉ giữ kết quả, không bao giờ lưu mã đó.</td><td>Kết quả kiểm tra: 30 ngày</td></tr>
+        <tr><td>Mã thiết bị đã băm</td><td>Nếu ứng dụng đếm lượt miễn phí trên máy chủ: mã một chiều tạo trên điện thoại từ Android ID và tên gói của ứng dụng, rồi được băm thêm lần nữa trên máy chủ. Mã này không thể đảo ngược thành Android ID và khác nhau giữa các ứng dụng. Mã giúp lượt miễn phí không bị đặt lại khi cài lại ứng dụng.</td><td>Đến 12 tháng sau lần dùng gần nhất</td></tr>
+        <tr><td>Nhật ký máy chủ</td><td>Nếu ứng dụng kết nối tới máy chủ của chúng tôi: địa chỉ IP, thời gian, địa chỉ được gọi, phiên bản ứng dụng và loại thiết bị hoặc phần mềm gửi yêu cầu. Dùng để vận hành dịch vụ, chặn lạm dụng và sửa lỗi.</td><td>Khoảng 30 ngày</td></tr>
+        <tr><td>Góp ý bạn gửi trong ứng dụng</td><td>Nội dung góp ý kèm chi tiết kỹ thuật như phiên bản ứng dụng, ngôn ngữ, mã lỗi và loại gói, để chúng tôi trả lời và cải thiện ứng dụng.</td><td>Chừng nào còn giúp cải thiện ứng dụng; bạn yêu cầu thì chúng tôi xoá</td></tr>
+        <tr><td>Email bạn gửi cho chúng tôi</td><td>Để trả lời và xử lý yêu cầu của bạn.</td><td>Chừng nào còn cần để xử lý yêu cầu của bạn</td></tr>
       </table>
     </div>
-    <p><strong>Chúng tôi không thu thập</strong> tên, số điện thoại, danh bạ, ảnh hoặc tệp khác mà bạn không chọn, vị trí chính xác, mã nhận dạng quảng cáo, hay bất kỳ tài khoản hoặc mật khẩu nào.</p>
+    <p><strong>Chúng tôi không thu thập</strong> số điện thoại, danh bạ, ảnh hoặc tệp mà bạn không chọn, hay vị trí chính xác của bạn.</p>
 
-    <h2 id="vi-device"><span class="no">4.</span>Thông tin chỉ lưu trên điện thoại</h2>
-    <p>Lịch sử chuyển đổi (gồm tên tệp), các cài đặt và số lượt miễn phí đã dùng được lưu bên trong ứng dụng. Kết quả bạn lưu sẽ nằm trong thư mục bạn nhìn thấy được, như Downloads. Nếu bạn bật sao lưu của Android, Android có thể đưa dữ liệu của ứng dụng vào bản sao lưu trong tài khoản Google của chính bạn; bản sao lưu đó thuộc về bạn và chúng tôi không truy cập được. Gỡ ứng dụng hoặc xoá dữ liệu ứng dụng sẽ xoá mọi thứ lưu bên trong nó. Các kết quả đã lưu vào Downloads vẫn còn cho tới khi bạn tự xoá.</p>
+    <h2 id="vi-permissions"><span class="no">10.</span>Quyền truy cập</h2>
+    <p>Ứng dụng của chúng tôi chỉ xin những quyền Android mà tính năng của nó cần. Các quyền này có thể gồm truy cập Internet và trạng thái mạng; quyền hiện thông báo (Android 13 trở lên); với ứng dụng có quảng cáo hoặc thống kê sử dụng, quyền mã nhận dạng quảng cáo và các quyền dịch vụ quảng cáo của Android (Privacy Sandbox) do thư viện của Google thêm vào; Google Play Billing; và Google Play Install Referrer, cho ứng dụng biết được cài từ trang cửa hàng hay chiến dịch nào. Ứng dụng có đăng nhập Google dùng Credential Manager của Android, thư viện này khai báo quyền sinh trắc học cho khoá đăng nhập (passkey); ứng dụng của chúng tôi không đọc dữ liệu vân tay hay khuôn mặt của bạn.</p>
+    <p>Chúng tôi không xin quyền vị trí, danh bạ, máy ảnh, micrô hay bộ nhớ trừ khi một tính năng thật sự cần, và khi đó sẽ mô tả ở trang này trước. Bạn chọn tệp bằng trình chọn tệp có sẵn của Android. Trang Google Play của từng ứng dụng có danh sách đầy đủ các quyền.</p>
 
-    <h2 id="vi-permissions"><span class="no">5.</span>Quyền truy cập</h2>
-    <p>Ứng dụng tiện ích của chúng tôi chỉ xin quyền truy cập Internet, trạng thái mạng và, từ Android 13 trở lên, quyền hiện thông báo (ví dụ “tệp của bạn đã xong”). Ứng dụng không xin quyền bộ nhớ: bạn chọn tệp bằng trình chọn tệp có sẵn của Android, và kết quả được lưu qua kho phương tiện của Android. Bạn có thể tắt thông báo bất cứ lúc nào trong cài đặt Android.</p>
-
-    <h2 id="vi-services"><span class="no">6.</span>Dịch vụ chúng tôi dùng</h2>
+    <h2 id="vi-services"><span class="no">11.</span>Dịch vụ chúng tôi dùng</h2>
     <p>Mỗi ứng dụng có thể chỉ dùng một phần trong số này. Chúng tôi không dùng dịch vụ chuyển đổi tệp của bên thứ ba nào.</p>
     <div class="table-wrap">
       <table>
         <tr><th>Nhà cung cấp</th><th>Dùng để</th><th>Thông tin quyền riêng tư của họ</th></tr>
-        <tr><td>Google Cloud</td><td>Chạy máy chủ chuyển đổi, lưu bản ghi tác vụ và nhật ký (Cloud Run, Cloud Storage, Firestore, Cloud Tasks, Cloud Logging, BigQuery)</td><td><a href="https://cloud.google.com/terms/cloud-privacy-notice">Thông báo quyền riêng tư của Google Cloud</a></td></tr>
-        <tr><td>Google Firebase</td><td>Thống kê sử dụng, thông báo và cài đặt từ xa (Analytics, Cloud Messaging, Remote Config)</td><td><a href="https://firebase.google.com/support/privacy">Quyền riêng tư và bảo mật trong Firebase</a></td></tr>
-        <tr><td>Google Play</td><td>Mua trong ứng dụng, kiểm tra tính toàn vẹn và nhắc cập nhật (Billing, Play Integrity, In-app Updates)</td><td><a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a></td></tr>
+        <tr><td>Google Cloud</td><td>Chạy máy chủ, lưu bản ghi tác vụ và nhật ký (Cloud Run, Cloud Storage, Firestore, Cloud Tasks, Cloud Logging, BigQuery)</td><td><a href="https://cloud.google.com/terms/cloud-privacy-notice">Thông báo quyền riêng tư của Google Cloud</a></td></tr>
+        <tr><td>Google Firebase</td><td>Thống kê sử dụng, báo cáo lỗi, cài đặt từ xa và thông báo (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td><a href="https://firebase.google.com/support/privacy">Quyền riêng tư và bảo mật trong Firebase</a></td></tr>
+        <tr><td>Google Play</td><td>Mua trong ứng dụng, kiểm tra tính toàn vẹn, nhắc cập nhật và nguồn cài đặt (Billing, Play Integrity, In-app Updates, Install Referrer)</td><td><a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a></td></tr>
+        <tr><td>Google Drive và đăng nhập Google</td><td>Bản sao lưu bạn chọn lưu vào Google Drive của chính bạn; Google lưu theo tài khoản Google của bạn, không phải thay mặt chúng tôi</td><td><a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a></td></tr>
+        <tr><td>Google AdMob và User Messaging Platform</td><td>Hiện và đo lường quảng cáo, hỏi ý kiến đồng ý quảng cáo khi luật yêu cầu</td><td><a href="https://policies.google.com/technologies/partner-sites?hl=vi">Cách Google sử dụng thông tin từ ứng dụng dùng dịch vụ của Google</a></td></tr>
       </table>
     </div>
 
-    <h2 id="vi-purposes"><span class="no">7.</span>Mục đích sử dụng thông tin</h2>
+    <h2 id="vi-purposes"><span class="no">12.</span>Mục đích sử dụng thông tin</h2>
     <ul>
-      <li><strong>Cung cấp điều bạn yêu cầu:</strong> chuyển đổi và xem trước tệp, mở khoá tính năng bạn đã trả phí.</li>
+      <li><strong>Cung cấp điều bạn yêu cầu:</strong> sao lưu dữ liệu vào Google Drive của bạn khi bạn yêu cầu, chuyển đổi và xem trước tệp, mở khoá tính năng bạn đã trả phí, gửi lời nhắc bạn đặt.</li>
       <li><strong>Giữ dịch vụ an toàn và công bằng:</strong> kiểm tra tính toàn vẹn, nhật ký máy chủ và đếm lượt miễn phí.</li>
-      <li><strong>Cải thiện ứng dụng:</strong> thống kê sử dụng và góp ý.</li>
+      <li><strong>Cải thiện ứng dụng:</strong> thống kê sử dụng, báo cáo lỗi và góp ý.</li>
+      <li><strong>Duy trì bản miễn phí:</strong> hiện quảng cáo ở ứng dụng có quảng cáo.</li>
       <li><strong>Liên lạc với bạn:</strong> trả lời email và thỉnh thoảng gửi thông báo.</li>
     </ul>
-    <p>Tuỳ theo luật áp dụng với bạn, chúng tôi dựa trên việc cần thiết để cung cấp dịch vụ bạn yêu cầu, lợi ích chính đáng của chúng tôi trong việc giữ dịch vụ an toàn và cải thiện nó, nghĩa vụ theo pháp luật, và sự đồng ý của bạn khi luật yêu cầu phải có đồng ý. Khi dựa trên sự đồng ý, bạn có thể rút lại bất cứ lúc nào; việc rút lại không ảnh hưởng tới những gì đã thực hiện trước đó.</p>
+    <p>Tuỳ theo luật áp dụng với bạn, chúng tôi dựa trên việc cần thiết để cung cấp dịch vụ bạn yêu cầu, lợi ích chính đáng của chúng tôi trong việc giữ dịch vụ an toàn và cải thiện nó, nghĩa vụ theo pháp luật, và sự đồng ý của bạn khi luật yêu cầu phải có đồng ý (ví dụ với quảng cáo cá nhân hoá và, theo pháp luật Việt Nam, với việc xử lý dữ liệu cá nhân của bạn). Khi dựa trên sự đồng ý, bạn có thể rút lại bất cứ lúc nào; việc rút lại không ảnh hưởng tới những gì đã thực hiện trước đó.</p>
 
-    <h2 id="vi-sharing"><span class="no">8.</span>Chia sẻ thông tin</h2>
-    <p>Chúng tôi không bán, cho thuê hay trao đổi thông tin của bạn, và không chia sẻ thông tin để quảng cáo. Các nhà cung cấp ở mục 6 xử lý thông tin thay mặt chúng tôi theo điều khoản của họ. Chúng tôi có thể cung cấp thông tin khi pháp luật yêu cầu, hoặc để bảo vệ quyền lợi và sự an toàn của người dùng và dịch vụ. Nếu một ứng dụng được chuyển giao cho nhà phát triển khác, chính sách này vẫn áp dụng với thông tin đã thu thập trước khi chuyển giao.</p>
+    <h2 id="vi-sharing"><span class="no">13.</span>Chia sẻ thông tin</h2>
+    <p>Chúng tôi không bán, cho thuê hay trao đổi thông tin của bạn. Các nhà cung cấp ở mục 11 xử lý thông tin thay mặt chúng tôi theo điều khoản của họ. Ở ứng dụng có quảng cáo, Google còn dùng thông tin quảng cáo nêu ở mục 7 cho mục đích riêng của họ theo chính sách của họ. Chúng tôi có thể cung cấp thông tin khi pháp luật yêu cầu, hoặc để bảo vệ quyền lợi và sự an toàn của người dùng và dịch vụ. Nếu một ứng dụng được chuyển giao cho nhà phát triển khác, chính sách này vẫn áp dụng với thông tin đã thu thập trước khi chuyển giao.</p>
 
-    <h2 id="vi-where"><span class="no">9.</span>Nơi xử lý thông tin</h2>
-    <p>Máy chủ và các bản ghi của chúng tôi đặt tại khu vực Singapore của Google Cloud. Google có thể xử lý dữ liệu thống kê và dữ liệu dịch vụ khác tại Hoa Kỳ và các quốc gia khác, với các biện pháp bảo vệ như điều khoản hợp đồng mẫu.</p>
+    <h2 id="vi-where"><span class="no">14.</span>Nơi xử lý thông tin</h2>
+    <p>Máy chủ và bản ghi tác vụ chuyển đổi tệp của chúng tôi đặt tại khu vực Singapore của Google Cloud. Nếu bạn ở Việt Nam, điều này có nghĩa là tệp bạn gửi đi chuyển đổi được xử lý ngoài lãnh thổ Việt Nam. Bản sao lưu trong Google Drive do Google lưu cùng các dữ liệu khác của tài khoản Google của bạn, theo thoả thuận giữa bạn và Google; chúng tôi không chọn nơi lưu. Google có thể xử lý dữ liệu thống kê, báo cáo lỗi, dữ liệu quảng cáo và dữ liệu dịch vụ khác tại Hoa Kỳ và các quốc gia khác, với các biện pháp bảo vệ như điều khoản hợp đồng mẫu.</p>
 
-    <h2 id="vi-security"><span class="no">10.</span>Bảo mật</h2>
-    <p>Mọi kết nối đều dùng HTTPS. Kho lưu trữ ở chế độ riêng tư, được Google Cloud mã hoá khi lưu và chặn truy cập công khai. Chỉ nhà phát triển truy cập được hệ thống, và khoá máy chủ được cất trong trình quản lý bí mật. Không hệ thống nào an toàn tuyệt đối, nên chúng tôi giữ ít dữ liệu nhất có thể, trong thời gian ngắn nhất có thể.</p>
+    <h2 id="vi-retention"><span class="no">15.</span>Lưu giữ và xoá thông tin</h2>
+    <p>Chúng tôi chỉ giữ thông tin trong thời gian nêu ở từng mục trên, sau đó xoá hoặc chỉ giữ ở dạng không nhận diện được bạn. Để xoá dữ liệu, hãy dùng tuỳ chọn trong ứng dụng hoặc làm theo trang <a href="delete-account.html">Xoá dữ liệu</a>, trang này cũng nêu dữ liệu nào bị xoá và dữ liệu nào có thể được giữ lại. Dữ liệu đã xoá có thể còn trong bản sao lưu đã mã hoá của Google một thời gian ngắn trước khi bị xoá hẳn.</p>
 
-    <h2 id="vi-children"><span class="no">11.</span>Trẻ em</h2>
-    <p>Ứng dụng tiện ích của chúng tôi dành cho người lớn và người làm nghề, không hướng tới trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Nếu bạn cho rằng một trẻ em đã gửi thông tin cho chúng tôi qua ứng dụng, hãy liên hệ để chúng tôi xoá.</p>
+    <h2 id="vi-security"><span class="no">16.</span>Bảo mật</h2>
+    <p>Mọi kết nối đều dùng HTTPS. Dữ liệu lưu trữ ở chế độ riêng tư, được Google Cloud mã hoá khi lưu và chặn truy cập công khai. Bản sao lưu trong Google Drive được bảo vệ bằng tài khoản Google của bạn, và chúng tôi không truy cập được. Chỉ nhà phát triển truy cập được hệ thống, và khoá máy chủ được cất trong trình quản lý bí mật. Không hệ thống nào an toàn tuyệt đối, nên chúng tôi giữ ít dữ liệu nhất có thể, trong thời gian ngắn nhất có thể.</p>
 
-    <h2 id="vi-rights"><span class="no">12.</span>Quyền và lựa chọn của bạn</h2>
+    <h2 id="vi-children"><span class="no">17.</span>Trẻ em</h2>
+    <p>Ứng dụng của chúng tôi không hướng tới trẻ em dưới 13 tuổi, và quảng cáo trong ứng dụng không nhắm tới trẻ em. Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Nếu bạn cho rằng một trẻ em đã gửi thông tin cho chúng tôi qua ứng dụng, hãy liên hệ để chúng tôi xoá.</p>
+
+    <h2 id="vi-rights"><span class="no">18.</span>Quyền và lựa chọn của bạn</h2>
     <p>Tuỳ nơi bạn sống, bạn có thể có quyền được biết, được truy cập, chỉnh sửa hoặc xoá thông tin, hạn chế hoặc phản đối việc sử dụng, nhận bản sao thông tin, rút lại sự đồng ý, và khiếu nại tới cơ quan bảo vệ dữ liệu.</p>
     <ul>
       <li><strong>Khu vực kinh tế châu Âu, Vương quốc Anh, Thuỵ Sĩ:</strong> bạn có các quyền theo GDPR nêu trên và có thể khiếu nại tới cơ quan giám sát tại nơi bạn sống.</li>
-      <li><strong>California và các bang khác của Hoa Kỳ:</strong> chúng tôi không bán hay “chia sẻ” thông tin cá nhân cho quảng cáo theo hành vi, và không dùng thông tin cá nhân nhạy cảm để suy đoán đặc điểm của bạn.</li>
+      <li><strong>California và các bang khác của Hoa Kỳ:</strong> chúng tôi không bán thông tin cá nhân để lấy tiền và không dùng thông tin cá nhân nhạy cảm để suy đoán đặc điểm của bạn. Ở ứng dụng có quảng cáo, quảng cáo cá nhân hoá có thể được coi là “chia sẻ” cho quảng cáo nhắm mục tiêu theo luật một số bang; bạn có thể từ chối qua tuỳ chọn quyền riêng tư quảng cáo trong ứng dụng hoặc bằng cách xoá mã nhận dạng quảng cáo.</li>
       <li><strong>Việt Nam:</strong> theo Luật Bảo vệ dữ liệu cá nhân, bạn có thể yêu cầu truy cập, chỉnh sửa, xoá hoặc hạn chế xử lý dữ liệu và rút lại sự đồng ý. Chúng tôi xử lý yêu cầu trong thời hạn pháp luật quy định.</li>
     </ul>
-    <p><strong>Cách gửi yêu cầu:</strong> email tới <a href="mailto:lumanhthangvblcvn@gmail.com">lumanhthangvblcvn@gmail.com</a>, ghi tên ứng dụng và điều bạn muốn chúng tôi làm. Vì ứng dụng không có tài khoản, bạn nên ghi thêm dòng máy và khoảng thời gian đã dùng ứng dụng; chúng tôi có thể hỏi thêm chi tiết để tìm đúng dữ liệu. Chúng tôi xác nhận yêu cầu sớm và hoàn tất trong thời hạn luật áp dụng cho bạn cho phép, chậm nhất là 30 ngày.</p>
-    <p><strong>Những việc bạn làm được ngay:</strong> gỡ ứng dụng để xoá dữ liệu trên điện thoại; tắt thông báo trong cài đặt Android; huỷ gói thuê bao trong Google Play › Thanh toán và gói thuê bao.</p>
+    <p><strong>Cách gửi yêu cầu:</strong> email tới <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>, ghi tên ứng dụng và điều bạn muốn chúng tôi làm. Chúng tôi không giữ bản sao lưu trong Google Drive của bạn, nên bạn tự xoá được (xem <a href="delete-account.html">Xoá dữ liệu</a>). Với dữ liệu trên máy chủ của chúng tôi, hãy ghi thêm dòng máy và khoảng thời gian đã dùng ứng dụng; chúng tôi có thể hỏi thêm chi tiết để tìm đúng dữ liệu. Chúng tôi xác nhận yêu cầu sớm và hoàn tất trong thời hạn luật áp dụng cho bạn cho phép, chậm nhất là 30 ngày.</p>
+    <p><strong>Những việc bạn làm được ngay:</strong> xoá bản sao lưu Google Drive hoặc ngắt kết nối tài khoản Google trong ứng dụng; tắt thống kê sử dụng hoặc báo cáo lỗi trong cài đặt của ứng dụng nếu có; đổi lựa chọn quảng cáo ở mục tuỳ chọn quyền riêng tư quảng cáo của ứng dụng; đặt lại hoặc xoá mã nhận dạng quảng cáo trong cài đặt Android; tắt thông báo trong cài đặt Android; gỡ ứng dụng để xoá dữ liệu trên điện thoại; huỷ gói thuê bao trong Google Play › Thanh toán và gói thuê bao.</p>
 
-    <h2 id="vi-changes"><span class="no">13.</span>Thay đổi chính sách</h2>
-    <p>Chúng tôi cập nhật chính sách khi ứng dụng hoặc pháp luật thay đổi, ví dụ khi một ứng dụng bắt đầu dùng dịch vụ mới. Ngày ở đầu trang cho biết phiên bản hiện tại. Nếu thay đổi quan trọng, chúng tôi sẽ thông báo thêm trong ứng dụng hoặc trong ghi chú phát hành.</p>
+    <h2 id="vi-changes"><span class="no">19.</span>Thay đổi chính sách</h2>
+    <p>Chúng tôi cập nhật chính sách khi ứng dụng hoặc pháp luật thay đổi, ví dụ khi một ứng dụng bắt đầu dùng loại thông tin hoặc dịch vụ mới. Ngày ở đầu trang cho biết phiên bản hiện tại. Nếu thay đổi quan trọng, chúng tôi sẽ thông báo thêm trong ứng dụng hoặc trong ghi chú phát hành.</p>
 
     <div class="contact-card" id="vi-contact">
-      <h2><span class="no">14.</span>Liên hệ</h2>
+      <h2><span class="no">20.</span>Liên hệ</h2>
       <p>ManhThang · Việt Nam</p>
-      <p>Email: <a href="mailto:lumanhthangvblcvn@gmail.com">lumanhthangvblcvn@gmail.com</a></p>
+      <p>Email: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+      <p>Muốn xoá dữ liệu? Xem <a href="delete-account.html">Xoá dữ liệu</a>.</p>
       <p>Bạn tìm chính sách cho game? Game có chính sách riêng: <a href="privacy-policy.html">Chính sách quyền riêng tư – Game của ManhThang</a>.</p>
     </div>
   </article>
@@ -324,6 +461,7 @@
       <a href="./"><span lang="en">Home</span><span lang="vi">Trang chủ</span></a>
       <a href="privacy-policy.html"><span lang="en">Privacy Policy — Games</span><span lang="vi">Chính sách quyền riêng tư — Game</span></a>
       <a href="apps-privacy-policy.html"><span lang="en">Privacy Policy — Apps</span><span lang="vi">Chính sách quyền riêng tư — Ứng dụng</span></a>
+      <a href="delete-account.html"><span lang="en">Delete your data</span><span lang="vi">Xoá dữ liệu</span></a>
     </nav>
   </div>
 </footer>

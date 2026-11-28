@@ -1,0 +1,7 @@
+# Contact email shown on every page. Change it here only;
+# pages use it as {{ site.contact_email }}.
+contact_email: lumanhthanggame@gmail.com
+
+# Files kept in the repo but not published (Jekyll would otherwise serve them).
+exclude:
+  - CLAUDE.md
