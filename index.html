@@ -1,36 +1,503 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ManhThang Apps</title>
-<style>
-  body { margin: 0; background: #fbf6ea; color: #34201a; font: 16px/1.6 Georgia, "Times New Roman", serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-  h1 { font-size: 28px; margin: 0 0 8px; }
-  h2 { font-size: 20px; margin: 24px 0 8px; }
-  li { margin: 6px 0; }
-  a { color: #7a1f2b; }
-</style>
+<title>Lù Mạnh Thắng — Mobile game &amp; app developer</title>
+<meta name="description" content="Lù Mạnh Thắng (ManhThang): Unity developer focused on puzzle & casual mobile games, solo publisher of Hexa 2048, Gilded Solitaire, Lino and CADPort on Google Play.">
+<meta name="author" content="Lù Mạnh Thắng">
+<meta name="theme-color" content="#0a0c12">
+<link rel="canonical" href="https://thangxhanh.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thangxhanh.github.io/">
+<meta property="og:title" content="Lù Mạnh Thắng — Mobile game & app developer">
+<meta property="og:description" content="Puzzle games and useful apps, from the rules engine to the store page. Hexa 2048, Gilded Solitaire, Lino and CADPort on Google Play.">
+<meta property="og:image" content="https://thangxhanh.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+  (function () {
+    var d = document.documentElement, lang = 'en';
+    d.classList.add('js');
+    try {
+      var q = new URLSearchParams(location.search).get('lang');
+      var saved = localStorage.getItem('lang');
+      lang = (q === 'vi' || q === 'en') ? q : (saved === 'vi' ? 'vi' : 'en');
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+    } catch (e) {}
+    d.setAttribute('data-lang', lang);
+    d.lang = lang;
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-<main>
-<h1>Welcome to My App Developer Portfolio</h1>
-<p>Contact me: <a href="mailto:lumanhthangvblcvn@gmail.com">lumanhthangvblcvn@gmail.com</a></p>
+<div class="backdrop" aria-hidden="true"></div>
 
-<h2>Apps on Google Play</h2>
-<ul>
-  <li><a href="https://play.google.com/store/apps/details?id=com.manhthang.solitairepicture">Gilded Solitaire: Art Puzzle</a></li>
-  <li><a href="https://play.google.com/store/apps/details?id=com.manhthang.numberpuzzle">Lino: Number Path Puzzle</a></li>
-  <li><a href="https://play.google.com/store/apps/details?id=com.manhthang.cadconverter">CADPort: DWG DXF Converter</a></li>
-  <li><a href="https://play.google.com/store/apps/details?id=com.manhthang.cartburget">Ví Đi Chợ</a></li>
-</ul>
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="ManhThang — home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg-brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#ff8a6b"/><stop offset="1" stop-color="#b48cff"/></linearGradient></defs><path d="M16 1.5 29 9v14l-13 7.5L3 23V9z" fill="url(#lg-brand)"/><path d="M10.2 20.6v-9l5.8 5 5.8-5v9" fill="none" stroke="#1b1530" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>ManhThang</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#now"><span lang="en">Now</span><span lang="vi">Đang làm</span></a>
+      <a href="#shipped"><span lang="en">Shipped</span><span lang="vi">Đã làm</span></a>
+      <a href="#toolbox"><span lang="en">Toolbox</span><span lang="vi">Đồ nghề</span></a>
+      <a href="#journey"><span lang="en">Journey</span><span lang="vi">Hành trình</span></a>
+      <a href="#contact"><span lang="en">Contact</span><span lang="vi">Liên hệ</span></a>
+    </nav>
+    <div class="nav-tools">
+      <div class="seg" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="vi" aria-pressed="false">VI</button>
+      </div>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle light / dark theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 
-<h2>Privacy</h2>
-<p><a href="privacy-policy.html">Privacy Policy for Gilded Solitaire and Lino</a>. Other apps link their own privacy policy from their Google Play page.</p>
+<main id="top">
 
-<h2>Terms of Service</h2>
-<p><a href="cadport/terms.html">Terms of Service for CADPort</a></p>
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy" data-reveal>
+      <span class="eyebrow"><span class="live-dot" aria-hidden="true"></span>
+        <span lang="en">Mobile game &amp; app developer · Vietnam</span>
+        <span lang="vi">Lập trình viên game &amp; app mobile · Việt Nam</span>
+      </span>
+      <h1>Lù Mạnh Thắng
+        <span class="alias"><span lang="en">publishing as ManhThang on Google Play</span><span lang="vi">tên phát hành trên Google Play: ManhThang</span></span>
+      </h1>
+      <p class="lede" lang="en">I build <span class="grad">puzzle games</span> and useful apps — from the rules engine to the store page.</p>
+      <p class="lede" lang="vi">Mình làm <span class="grad">game giải đố</span> và app hữu ích — từ lõi luật chơi tới trang store.</p>
+      <p class="sub" lang="en">Unity developer focused on puzzle &amp; casual mobile games, and a solo publisher on Google Play. I like game logic you can test, levels that are provably solvable, and builds that stay smooth on cheap phones.</p>
+      <p class="sub" lang="vi">Lập trình viên Unity chuyên game puzzle &amp; casual trên mobile, đồng thời tự phát hành app trên Google Play. Mình thích logic game test được, level chắc chắn có lời giải, và bản build chạy mượt cả trên máy rẻ.</p>
+      <div class="cta">
+        <a class="btn primary" href="#shipped"><span lang="en">See what I've shipped</span><span lang="vi">Xem sản phẩm đã làm</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn" href="#contact"><span lang="en">Get in touch</span><span lang="vi">Liên hệ</span></a>
+      </div>
+      <div class="stats">
+        <div><b>4</b><span lang="en">apps live on Google Play</span><span lang="vi">app đang có trên Google Play</span></div>
+        <div><b>~3<span lang="en"> yrs</span><span lang="vi"> năm</span></b><span lang="en">making mobile puzzle games</span><span lang="vi">làm game puzzle mobile</span></div>
+        <div><b>150</b><span lang="en">levels in Hexa 2048</span><span lang="vi">màn chơi trong Hexa 2048</span></div>
+        <div><b>HUST</b><span lang="en">Computer Science, Hanoi</span><span lang="vi">Khoa học máy tính, Bách khoa Hà Nội</span></div>
+      </div>
+    </div>
+
+    <!-- Mini merge: a tiny playable nod to Hexa 2048 -->
+    <div class="toy" id="toy" data-reveal>
+      <div class="toy-top">
+        <div class="toy-title"><span lang="en">Mini merge</span><span lang="vi">Gộp số mini</span>
+          <small><span lang="en">A tiny taste of Hexa 2048</span><span lang="vi">Nếm thử Hexa 2048</span></small></div>
+        <div class="toy-meta">
+          <div class="toy-chip"><svg id="toyNext" viewBox="-22 -22 44 46" aria-hidden="true"></svg><span><span lang="en">NEXT</span><span lang="vi">TIẾP</span></span></div>
+          <div class="toy-chip"><span><span lang="en">BEST</span><span lang="vi">CAO NHẤT</span></span><output id="toyBest">32</output></div>
+        </div>
+      </div>
+      <svg class="toy-board" id="toyBoard" viewBox="-172 -160 344 328" role="group" aria-label="Mini merge board"></svg>
+      <div class="toy-foot">
+        <span><span lang="en">Tap an empty hex — equal neighbours merge, and merges chain.</span><span lang="vi">Chạm ô trống — ô kề cùng số sẽ gộp, gộp nối tiếp thành chuỗi.</span></span>
+        <button type="button" id="toyReset"><span lang="en">Reset</span><span lang="vi">Chơi lại</span></button>
+      </div>
+      <div class="toy-over" id="toyOver" aria-live="polite">
+        <div>
+          <p><span lang="en">Board full!</span><span lang="vi">Hết chỗ rồi!</span><br><span class="mono" style="font-size:15px;font-weight:500;color:var(--muted)"><span lang="en">Best tile</span><span lang="vi">Ô lớn nhất</span>: <span id="toyOverBest">0</span></span></p>
+          <button class="btn primary" type="button" id="toyAgain"><span lang="en">Play again</span><span lang="vi">Chơi lại</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-label="Tools I use">
+    <div class="ticker-track">
+      <span>Unity 6</span><span>C#</span><span>Kotlin</span><span>Jetpack Compose</span><span>Python</span><span>FastAPI</span><span>Docker</span><span>Google Cloud Run</span><span>Firebase</span><span>BigQuery</span><span>LevelPlay</span><span>AdMob</span><span>Play Billing</span><span>Remote Config A/B</span><span>DOTween</span><span>Unity Test Framework</span><span>ASO</span>
+      <span aria-hidden="true">Unity 6</span><span aria-hidden="true">C#</span><span aria-hidden="true">Kotlin</span><span aria-hidden="true">Jetpack Compose</span><span aria-hidden="true">Python</span><span aria-hidden="true">FastAPI</span><span aria-hidden="true">Docker</span><span aria-hidden="true">Google Cloud Run</span><span aria-hidden="true">Firebase</span><span aria-hidden="true">BigQuery</span><span aria-hidden="true">LevelPlay</span><span aria-hidden="true">AdMob</span><span aria-hidden="true">Play Billing</span><span aria-hidden="true">Remote Config A/B</span><span aria-hidden="true">DOTween</span><span aria-hidden="true">Unity Test Framework</span><span aria-hidden="true">ASO</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NOW ============ -->
+<section class="block" id="now">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div>
+        <div class="kicker"><span lang="en">01 — Now</span><span lang="vi">01 — Đang làm</span></div>
+        <h2><span lang="en">What I'm building right now</span><span lang="vi">Đang làm gì</span></h2>
+      </div>
+      <p lang="en">Updated November 2026: one game in live ops, and one app that gets an update most weeks.</p>
+      <p lang="vi">Cập nhật tháng 11/2026: một game đang vận hành và một app gần như tuần nào cũng có bản mới.</p>
+    </div>
+
+    <div class="now-grid" data-reveal-group>
+      <article class="card spot feature" data-reveal>
+        <div>
+          <div class="app-row">
+            <img src="assets/img/icon-hexa.webp" alt="" width="60" height="60">
+            <h3>Hexa 2048: Stack &amp; Merge</h3>
+            <span class="pill live">Live · v1.0.6</span>
+          </div>
+          <p class="lead" lang="en">Hexa stacking meets 2048. Drop a stack, matching numbers slide over from the neighbours, enough of a kind merge into the next number — and the chain keeps going.</p>
+          <p class="lead" lang="vi">Xếp chồng lục giác gặp 2048. Thả một chồng xuống, số giống nhau ở ô kề trượt sang, đủ số lượng thì gộp lên số lớn hơn — và chuỗi gộp cứ thế tiếp diễn.</p>
+          <p class="label"><span lang="en">Since launch</span><span lang="vi">Từ khi ra mắt</span></p>
+          <ul class="ticks">
+            <li lang="en"><b>150 levels</b> on a reworked difficulty curve, tuned with a bot that replays each level across many seeds.</li>
+            <li lang="vi"><b>150 màn</b> trên đường độ khó làm lại, chỉnh bằng bot tự chơi lại từng màn với nhiều seed.</li>
+            <li lang="en"><b>Rules engine in pure C#</b> with no UnityEngine reference — seeded, deterministic and covered by EditMode tests.</li>
+            <li lang="vi"><b>Lõi luật chơi bằng C# thuần</b>, không phụ thuộc UnityEngine — có seed, chạy tất định, có test EditMode.</li>
+            <li lang="en"><b>Flow and ad pacing</b> tuned through Remote Config and A/B toggles instead of guesswork.</li>
+            <li lang="vi"><b>Luồng chơi và nhịp quảng cáo</b> chỉnh qua Remote Config và A/B test thay vì đoán.</li>
+          </ul>
+          <div class="actions">
+            <a class="store-link" href="https://play.google.com/store/apps/details?id=com.manhthang.hexa2048" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .8.9 1.3 1.6.9l14.3-8.8c.6-.4.6-1.4 0-1.8L6.6 2.3C5.9 1.9 5 2.4 5 3.2z" fill="currentColor"/></svg>
+              <span lang="en">Get it on Google Play</span><span lang="vi">Tải trên Google Play</span></a>
+            <a class="store-link" href="#top"><span lang="en">Play the mini version ↑</span><span lang="vi">Chơi bản mini ↑</span></a>
+          </div>
+        </div>
+        <div class="phone-stage">
+          <div class="phone"><img src="assets/img/shot-hexa.webp" alt="Hexa 2048 gameplay: a hexagon board of numbered stacks" width="540" height="890" loading="lazy"></div>
+        </div>
+      </article>
+
+      <article class="card spot feature landscape" data-reveal>
+        <div>
+          <div class="app-row">
+            <img src="assets/img/icon-cadport.webp" alt="" width="60" height="60">
+            <h3>CADPort: DWG DXF PDF Converter</h3>
+            <span class="pill live">Live · v1.5.0</span>
+          </div>
+          <p class="lead" lang="en">Turns CAD drawings into the format you need, right on your phone — backed by its own conversion server on Google Cloud.</p>
+          <p class="lead" lang="vi">Chuyển bản vẽ CAD sang định dạng bạn cần ngay trên điện thoại — chạy bằng máy chủ chuyển đổi riêng trên Google Cloud.</p>
+          <p class="label"><span lang="en">Latest release</span><span lang="vi">Bản mới nhất</span></p>
+          <ul class="ticks">
+            <li lang="en"><b>KML/KMZ ↔ CAD</b> for survey drawings, with UTM, VN-2000 or any EPSG coordinate system.</li>
+            <li lang="vi"><b>KML/KMZ ↔ CAD</b> cho bản vẽ khảo sát, chọn hệ toạ độ UTM, VN-2000 hoặc mã EPSG bất kỳ.</li>
+            <li lang="en"><b>SVG ↔ DXF/DWG</b> at real size, for laser cutting and CNC.</li>
+            <li lang="vi"><b>SVG ↔ DXF/DWG</b> giữ đúng kích thước, cho cắt laser và CNC.</li>
+            <li lang="en"><b>Drawings inside ZIP files</b> open directly, unpacked on the phone.</li>
+            <li lang="vi"><b>Mở thẳng bản vẽ trong file ZIP</b>, giải nén ngay trên điện thoại.</li>
+            <li lang="en"><b>Heavy files</b> go through a server-side job queue instead of one long connection.</li>
+            <li lang="vi"><b>File nặng</b> đi qua hàng đợi xử lý trên máy chủ thay vì giữ một kết nối dài.</li>
+          </ul>
+          <div class="actions">
+            <a class="store-link" href="https://play.google.com/store/apps/details?id=com.manhthang.cadconverter" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .8.9 1.3 1.6.9l14.3-8.8c.6-.4.6-1.4 0-1.8L6.6 2.3C5.9 1.9 5 2.4 5 3.2z" fill="currentColor"/></svg>
+              <span lang="en">Get it on Google Play</span><span lang="vi">Tải trên Google Play</span></a>
+          </div>
+        </div>
+        <div class="cover-stage">
+          <img src="assets/img/cover-cadport.webp" alt="CADPort store banner: DWG to PDF, DXF, PNG and Excel" width="960" height="469" loading="lazy">
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHIPPED ============ -->
+<section class="block" id="shipped">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div>
+        <div class="kicker"><span lang="en">02 — Shipped</span><span lang="vi">02 — Đã làm</span></div>
+        <h2><span lang="en">Things I've shipped</span><span lang="vi">Sản phẩm đã ra mắt</span></h2>
+      </div>
+      <p lang="en">Each one is mine end to end: game design, code, store listing, analytics and every update after launch.</p>
+      <p lang="vi">Mỗi sản phẩm đều do mình làm từ đầu tới cuối: thiết kế, code, trang store, đo đạc và mọi bản cập nhật sau ra mắt.</p>
+    </div>
+
+    <div class="ship-grid">
+      <article class="card spot ship" data-reveal>
+        <div class="cover"><img src="assets/img/cover-hexa.webp" alt="Hexa 2048 store banner" width="960" height="469" loading="lazy"></div>
+        <div class="body">
+          <img class="icon" src="assets/img/icon-hexa.webp" alt="" width="66" height="66" loading="lazy">
+          <span class="meta pill"><span lang="en">Nov 2026</span><span lang="vi">11/2026</span></span>
+          <h3>Hexa 2048: Stack &amp; Merge</h3>
+          <p class="one" lang="en">Stack hexa tiles, merge numbers and chain combos across 150 levels.</p>
+          <p class="one" lang="vi">Xếp chồng lục giác, gộp số và tạo combo qua 150 màn chơi.</p>
+          <ul class="tags"><li>Unity 6</li><li>C#</li><li>Android</li></ul>
+          <ul class="ticks">
+            <li lang="en">Deterministic rules engine and bot-tuned difficulty</li>
+            <li lang="vi">Lõi luật tất định, độ khó chỉnh bằng bot</li>
+            <li lang="en">Boosters, four obstacle types and a coin economy</li>
+            <li lang="vi">Booster, 4 loại vật cản và kinh tế xu</li>
+            <li lang="en">Store listing in English and Vietnamese</li>
+            <li lang="vi">Trang store tiếng Anh và tiếng Việt</li>
+          </ul>
+          <a class="store-link" href="https://play.google.com/store/apps/details?id=com.manhthang.hexa2048" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .8.9 1.3 1.6.9l14.3-8.8c.6-.4.6-1.4 0-1.8L6.6 2.3C5.9 1.9 5 2.4 5 3.2z" fill="currentColor"/></svg>Google Play</a>
+        </div>
+      </article>
+
+      <article class="card spot ship" data-reveal>
+        <div class="cover"><img src="assets/img/cover-gilded.webp" alt="Gilded Solitaire store banner" width="960" height="469" loading="lazy"></div>
+        <div class="body">
+          <img class="icon" src="assets/img/icon-gilded.webp" alt="" width="66" height="66" loading="lazy">
+          <span class="meta pill"><span lang="en">Oct 2026</span><span lang="vi">10/2026</span></span>
+          <h3>Gilded Solitaire: Art Puzzle</h3>
+          <p class="one" lang="en">Solitaire meets fine art: deal cards from the tableau to rebuild famous paintings on a small board.</p>
+          <p class="one" lang="vi">Solitaire gặp hội hoạ: rút bài từ các cột để ghép lại những bức tranh nổi tiếng trên một bàn ghép nhỏ.</p>
+          <ul class="tags"><li>Unity 6</li><li>C#</li><li>Android</li></ul>
+          <ul class="ticks">
+            <li lang="en">Idea tested with an HTML playable before any Unity code</li>
+            <li lang="vi">Thử ý tưởng bằng bản chơi thử HTML trước khi viết dòng Unity nào</li>
+            <li lang="en">Tuned for low-end Android phones</li>
+            <li lang="vi">Tối ưu cho máy Android cấu hình thấp</li>
+            <li lang="en">Ad mediation, in-app purchases and consent flow built in</li>
+            <li lang="vi">Có sẵn mediation quảng cáo, mua trong app và luồng xin đồng ý</li>
+          </ul>
+          <a class="store-link" href="https://play.google.com/store/apps/details?id=com.manhthang.solitairepicture" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .8.9 1.3 1.6.9l14.3-8.8c.6-.4.6-1.4 0-1.8L6.6 2.3C5.9 1.9 5 2.4 5 3.2z" fill="currentColor"/></svg>Google Play</a>
+        </div>
+      </article>
+
+      <article class="card spot ship" data-reveal>
+        <div class="cover"><img src="assets/img/cover-lino.webp" alt="Lino store banner: picture levels drawn with numbers" width="960" height="502" loading="lazy"></div>
+        <div class="body">
+          <img class="icon" src="assets/img/icon-lino.webp" alt="" width="66" height="66" loading="lazy">
+          <span class="meta pill"><span lang="en">Sep 2026</span><span lang="vi">09/2026</span></span>
+          <h3>Lino: Number Path Puzzle</h3>
+          <p class="one" lang="en">Draw one line through every number in order. Blank cells take whatever number keeps a full solution alive — a live solver decides.</p>
+          <p class="one" lang="vi">Vẽ một nét liền qua mọi ô theo thứ tự. Ô trống nhận số nào do solver quyết định, miễn bàn vẫn còn lời giải trọn vẹn.</p>
+          <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Android</li></ul>
+          <ul class="ticks">
+            <li lang="en">Native Kotlin + Compose — the whole game is under 10 MB</li>
+            <li lang="vi">Kotlin + Compose thuần — cả game dưới 10 MB</li>
+            <li lang="en">Picture levels that draw a heart, a cat, a rocket…</li>
+            <li lang="vi">Màn hình ảnh: giải xong thành trái tim, con mèo, tên lửa…</li>
+            <li lang="en">Plays fully offline, no timer</li>
+            <li lang="vi">Chơi offline hoàn toàn, không tính giờ</li>
+          </ul>
+          <a class="store-link" href="https://play.google.com/store/apps/details?id=com.manhthang.numberpuzzle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .8.9 1.3 1.6.9l14.3-8.8c.6-.4.6-1.4 0-1.8L6.6 2.3C5.9 1.9 5 2.4 5 3.2z" fill="currentColor"/></svg>Google Play</a>
+        </div>
+      </article>
+
+      <article class="card spot ship" data-reveal>
+        <div class="cover"><img src="assets/img/cover-cadport.webp" alt="CADPort store banner: DWG to PDF, DXF, PNG and Excel" width="960" height="469" loading="lazy"></div>
+        <div class="body">
+          <img class="icon" src="assets/img/icon-cadport.webp" alt="" width="66" height="66" loading="lazy">
+          <span class="meta pill"><span lang="en">Aug 2026</span><span lang="vi">08/2026</span></span>
+          <h3>CADPort: DWG DXF PDF Converter</h3>
+          <p class="one" lang="en">Convert CAD drawings on your phone: DWG ↔ DXF, and to PDF, PNG, SVG, KML or Excel.</p>
+          <p class="one" lang="vi">Chuyển đổi bản vẽ CAD ngay trên điện thoại: DWG ↔ DXF, và sang PDF, PNG, SVG, KML hoặc Excel.</p>
+          <ul class="tags"><li>Kotlin</li><li>Compose</li><li>Python</li><li>Cloud Run</li></ul>
+          <ul class="ticks">
+            <li lang="en">Own conversion server on Google Cloud Run; files are deleted once the result is delivered</li>
+            <li lang="vi">Máy chủ chuyển đổi riêng trên Google Cloud Run; file bị xoá ngay khi trả kết quả</li>
+            <li lang="en">Store page and release notes in six languages</li>
+            <li lang="vi">Trang store và ghi chú phát hành bằng 6 ngôn ngữ</li>
+            <li lang="en">Moved from ads to CADPort Pro after reading the numbers in BigQuery</li>
+            <li lang="vi">Chuyển từ quảng cáo sang gói CADPort Pro sau khi đọc số liệu trên BigQuery</li>
+          </ul>
+          <a class="store-link" href="https://play.google.com/store/apps/details?id=com.manhthang.cadconverter" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .8.9 1.3 1.6.9l14.3-8.8c.6-.4.6-1.4 0-1.8L6.6 2.3C5.9 1.9 5 2.4 5 3.2z" fill="currentColor"/></svg>Google Play</a>
+        </div>
+      </article>
+
+      <article class="card spot ship wide" data-reveal>
+        <div class="cover"><img src="assets/img/cover-thesis.webp" alt="Zoomystery Anomaly: the gate of an abandoned zoo at night" width="888" height="500" loading="lazy"></div>
+        <div class="body">
+          <span class="meta pill"><span lang="en">Thesis · 2026</span><span lang="vi">Đồ án · 2026</span></span>
+          <h3>Zoomystery Anomaly</h3>
+          <p class="one" lang="en">A 3D survival-horror game for mobile: investigate an abandoned zoo at night, collect clues, crack codes and stay away from what lives there.</p>
+          <p class="one" lang="vi">Game kinh dị sinh tồn 3D trên mobile: điều tra một sở thú bỏ hoang trong đêm, thu thập manh mối, giải mật mã và tránh xa những thứ đang sống ở đó.</p>
+          <ul class="tags"><li>Unity</li><li>3D</li><li>Android</li></ul>
+          <ul class="ticks">
+            <li lang="en">Graduation thesis — Computer Science, Hanoi University of Science and Technology</li>
+            <li lang="vi">Đồ án tốt nghiệp — Khoa học máy tính, Đại học Bách khoa Hà Nội</li>
+            <li lang="en">First-person controls, a camera with night vision, two chapters with their own maps, scripted jump-scares</li>
+            <li lang="vi">Điều khiển góc nhìn thứ nhất, máy ảnh nhìn đêm, hai chương với bản đồ riêng, cảnh hù doạ dựng sẵn</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOOLBOX ============ -->
+<section class="block" id="toolbox">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div>
+        <div class="kicker"><span lang="en">03 — Toolbox</span><span lang="vi">03 — Đồ nghề</span></div>
+        <h2><span lang="en">How I build</span><span lang="vi">Cách mình làm</span></h2>
+      </div>
+      <p lang="en">Three habits that show up in every project, and the tools behind them.</p>
+      <p lang="vi">Ba thói quen có mặt trong mọi dự án, và bộ công cụ đi kèm.</p>
+    </div>
+
+    <div class="principles">
+      <article class="card spot principle" data-reveal>
+        <div class="n grad">01</div>
+        <h3><span lang="en">Logic first</span><span lang="vi">Luật chơi trước</span></h3>
+        <p lang="en">Rules live in plain C# or Kotlin with tests. The view only replays events, so any bug can be reproduced from a seed.</p>
+        <p lang="vi">Luật chơi nằm trong C# hoặc Kotlin thuần, có test. Phần hiển thị chỉ phát lại sự kiện, nên lỗi nào cũng tái hiện được từ một seed.</p>
+      </article>
+      <article class="card spot principle" data-reveal>
+        <div class="n grad">02</div>
+        <h3><span lang="en">Prove it's solvable</span><span lang="vi">Chứng minh giải được</span></h3>
+        <p lang="en">Solvers and bots play every level before players do, and measure how hard it really is.</p>
+        <p lang="vi">Solver và bot chơi thử mọi màn trước người chơi, và đo xem màn đó thật sự khó cỡ nào.</p>
+      </article>
+      <article class="card spot principle" data-reveal>
+        <div class="n grad">03</div>
+        <h3><span lang="en">Measure, then decide</span><span lang="vi">Đo rồi mới quyết</span></h3>
+        <p lang="en">Profile on real low-end phones; read analytics and A/B results in BigQuery before touching prices, ads or difficulty.</p>
+        <p lang="vi">Đo hiệu năng trên máy thật cấu hình thấp; đọc analytics và kết quả A/B trên BigQuery trước khi đổi giá, quảng cáo hay độ khó.</p>
+      </article>
+    </div>
+
+    <div class="skills">
+      <div class="card skill" data-reveal>
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5h4M8 7.5v4M15.5 9.5h.01M18 11.5h.01"/><path d="M7.5 5h9a5 5 0 0 1 4.9 6l-.9 4.6a2.6 2.6 0 0 1-4.5 1.2L14 15h-4l-2 1.8a2.6 2.6 0 0 1-4.5-1.2L2.6 11A5 5 0 0 1 7.5 5z"/></svg><span lang="en">Games</span><span lang="vi">Game</span></h4>
+        <ul class="tags"><li>Unity 6</li><li>C#</li><li>DOTween</li><li>uGUI</li><li>Unity Test Framework</li><li>Editor tooling</li><li>Profiler</li></ul>
+      </div>
+      <div class="card skill" data-reveal>
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20.5 7.5v9L12 21.5 3.5 16.5v-9z"/><path d="M12 8l3.5 2v4L12 16l-3.5-2v-4z"/></svg><span lang="en">Puzzle systems</span><span lang="vi">Hệ thống puzzle</span></h4>
+        <ul class="tags"><li>Seeded RNG</li><li>Deterministic replays</li><li>Model–view split</li><li>Solvers</li><li>Level generation</li><li>Bot playtesting</li></ul>
+      </div>
+      <div class="card skill" data-reveal>
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Android</h4>
+        <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li><li>Play Billing</li><li>Storage Access Framework</li><li>R8</li></ul>
+      </div>
+      <div class="card skill" data-reveal>
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="4" width="17" height="7" rx="2"/><rect x="3.5" y="13" width="17" height="7" rx="2"/><path d="M7.5 7.5h.01M7.5 16.5h.01"/></svg><span lang="en">Backend &amp; data</span><span lang="vi">Backend &amp; dữ liệu</span></h4>
+        <ul class="tags"><li>Python</li><li>FastAPI</li><li>Docker</li><li>Cloud Run</li><li>Firebase</li><li>BigQuery</li></ul>
+      </div>
+      <div class="card skill" data-reveal>
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span lang="en">Shipping &amp; growth</span><span lang="vi">Phát hành &amp; tăng trưởng</span></h4>
+        <ul class="tags"><li>AdMob</li><li>LevelPlay</li><li>UMP consent</li><li>Remote Config</li><li>A/B tests</li><li>ASO</li><li>Ad creatives</li></ul>
+      </div>
+      <div class="card skill" data-reveal>
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="m7 9 3 3-3 3M13 15h4"/></svg><span lang="en">Workflow</span><span lang="vi">Cách làm việc</span></h4>
+        <ul class="tags"><li>Git</li><li>GitHub Actions</li><li>HTML prototypes</li><li>Claude Code</li><li>MCP for Unity</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<section class="block" id="journey">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div>
+        <div class="kicker"><span lang="en">04 — Journey</span><span lang="vi">04 — Hành trình</span></div>
+        <h2><span lang="en">The road so far</span><span lang="vi">Chặng đường đã qua</span></h2>
+      </div>
+    </div>
+    <ol class="timeline">
+      <li data-reveal>
+        <time>2019</time>
+        <div>
+          <h4><span lang="en">Computer Science at HUST</span><span lang="vi">Vào ngành Khoa học máy tính, Bách khoa Hà Nội</span></h4>
+          <p lang="en">Hanoi University of Science and Technology, School of Information and Communication Technology.</p>
+          <p lang="vi">Trường Công nghệ Thông tin và Truyền thông, Đại học Bách khoa Hà Nội.</p>
+        </div>
+      </li>
+      <li data-reveal>
+        <time>2024</time>
+        <div>
+          <h4><span lang="en">Puzzle games, full-time</span><span lang="vi">Làm game puzzle toàn thời gian</span></h4>
+          <p lang="en">Started building puzzle and casual mobile games in Unity every day: gameplay, UI, SDKs and updates after launch.</p>
+          <p lang="vi">Bắt đầu làm game puzzle &amp; casual bằng Unity hằng ngày: gameplay, UI, SDK và cập nhật sau phát hành.</p>
+        </div>
+      </li>
+      <li data-reveal>
+        <time><span lang="en">Jun 2026</span><span lang="vi">06/2026</span></time>
+        <div>
+          <h4><span lang="en">Graduation thesis</span><span lang="vi">Đồ án tốt nghiệp</span></h4>
+          <p lang="en">Zoomystery Anomaly, a 3D survival-horror mobile game built in Unity.</p>
+          <p lang="vi">Zoomystery Anomaly, game kinh dị sinh tồn 3D trên mobile làm bằng Unity.</p>
+        </div>
+      </li>
+      <li class="hl" data-reveal>
+        <time><span lang="en">Aug 2026</span><span lang="vi">08/2026</span></time>
+        <div>
+          <h4><span lang="en">ManhThang goes live</span><span lang="vi">ManhThang lên sóng</span></h4>
+          <p lang="en">First app on Google Play under my own name: CADPort, a CAD converter with its own cloud backend.</p>
+          <p lang="vi">App đầu tiên trên Google Play dưới tên riêng: CADPort, công cụ chuyển đổi file CAD có máy chủ riêng trên cloud.</p>
+        </div>
+      </li>
+      <li data-reveal>
+        <time><span lang="en">Sep 2026</span><span lang="vi">09/2026</span></time>
+        <div>
+          <h4>Lino</h4>
+          <p lang="en">A number-path puzzle written natively in Kotlin + Compose, under 10 MB.</p>
+          <p lang="vi">Game nối số viết thuần bằng Kotlin + Compose, dưới 10 MB.</p>
+        </div>
+      </li>
+      <li data-reveal>
+        <time><span lang="en">Oct 2026</span><span lang="vi">10/2026</span></time>
+        <div>
+          <h4>Gilded Solitaire</h4>
+          <p lang="en">Solitaire meets fine art — from an HTML prototype to the store. Work on Hexa 2048 begins.</p>
+          <p lang="vi">Solitaire gặp hội hoạ — từ bản chơi thử HTML tới store. Bắt đầu làm Hexa 2048.</p>
+        </div>
+      </li>
+      <li class="hl" data-reveal>
+        <time><span lang="en">Nov 2026</span><span lang="vi">11/2026</span></time>
+        <div>
+          <h4><span lang="en">Hexa 2048 launches, CADPort goes Pro</span><span lang="vi">Hexa 2048 ra mắt, CADPort lên Pro</span></h4>
+          <p lang="en">Hexa 2048 reaches Google Play, and CADPort drops ads for a Pro subscription.</p>
+          <p lang="vi">Hexa 2048 lên Google Play, CADPort bỏ quảng cáo để bán gói Pro.</p>
+        </div>
+      </li>
+      <li class="now" data-reveal>
+        <time><span lang="en">Now</span><span lang="vi">Hiện tại</span></time>
+        <div>
+          <h4><span lang="en">You are here</span><span lang="vi">Bạn đang ở đây</span></h4>
+          <p lang="en">Shipping updates to live apps and building new ones.</p>
+          <p lang="vi">Cập nhật các app đang chạy và dựng app mới.</p>
+        </div>
+      </li>
+    </ol>
+
+    <!-- ============ CONTACT ============ -->
+    <div class="contact" id="contact" data-reveal>
+      <div class="kicker"><span lang="en">05 — Contact</span><span lang="vi">05 — Liên hệ</span></div>
+      <h2><span lang="en">Let's make something people come back to.</span><span lang="vi">Cùng làm thứ khiến người ta muốn quay lại.</span></h2>
+      <p lang="en">A puzzle idea, an app, a collaboration, or just talking shop about level design and solvers — my inbox is open.</p>
+      <p lang="vi">Một ý tưởng puzzle, một app, lời mời hợp tác, hay chỉ muốn bàn chuyện level design và solver — cứ nhắn cho mình.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:lumanhthangvblcvn@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
+          lumanhthangvblcvn@gmail.com</a>
+        <button class="btn copy-mail" type="button" data-copy="lumanhthangvblcvn@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
+          <span class="idle"><span lang="en">Copy address</span><span lang="vi">Chép địa chỉ</span></span>
+          <span class="done"><span lang="en">Copied!</span><span lang="vi">Đã chép!</span></span>
+        </button>
+        <a class="btn" href="https://github.com/thangxhanh" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          GitHub</a>
+        <a class="btn" href="https://play.google.com/store/apps/developer?id=ManhThang" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .8.9 1.3 1.6.9l14.3-8.8c.6-.4.6-1.4 0-1.8L6.6 2.3C5.9 1.9 5 2.4 5 3.2z" fill="currentColor"/></svg>
+          <span lang="en">All apps on Google Play</span><span lang="vi">Tất cả app trên Google Play</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 ManhThang · Lù Mạnh Thắng</span>
+    <nav aria-label="Legal">
+      <a href="privacy-policy.html"><span lang="en">Privacy Policy — Games</span><span lang="vi">Chính sách quyền riêng tư — Game</span></a>
+      <a href="apps-privacy-policy.html"><span lang="en">Privacy Policy — Apps</span><span lang="vi">Chính sách quyền riêng tư — Ứng dụng</span></a>
+      <a href="cadport/terms.html"><span lang="en">CADPort Terms of Service</span><span lang="vi">Điều khoản dịch vụ CADPort</span></a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>

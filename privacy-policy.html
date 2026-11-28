@@ -1,85 +1,377 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en"
+  data-title-en="Privacy Policy – ManhThang Games"
+  data-title-vi="Chính sách quyền riêng tư – Game của ManhThang"
+  data-desc-en="How ManhThang's mobile games handle information: no accounts, progress saved on your phone, free games supported by ads, and your choices."
+  data-desc-vi="Cách các game mobile của ManhThang xử lý thông tin: không tài khoản, tiến độ lưu trên điện thoại, game miễn phí nhờ quảng cáo, và các lựa chọn của bạn.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ManhThang Games – Privacy Policy</title>
-<style>
-  :root { --ink: #34201a; --paper: #fbf6ea; --gold: #b07f22; --line: #e2d0ae; }
-  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 Georgia, "Times New Roman", serif; }
-  main { max-width: 820px; margin: 0 auto; padding: 32px 16px 64px; }
-  h1 { font-size: 28px; margin: 0 0 4px; }
-  h2 { font-size: 20px; margin: 32px 0 8px; color: var(--gold); }
-  p, li { margin: 8px 0; }
-  .table-wrap { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
-  th, td { border: 1px solid var(--line); padding: 8px; text-align: left; vertical-align: top; }
-  th { background: #f3e8cf; }
-  a { color: #7a1f2b; }
-  .meta { color: #6b5446; font-size: 14px; }
-</style>
+<title>Privacy Policy – ManhThang Games</title>
+<meta name="description" content="How ManhThang's mobile games handle information: no accounts, progress saved on your phone, free games supported by ads, and your choices.">
+<meta name="theme-color" content="#0a0c12">
+<link rel="canonical" href="https://thangxhanh.github.io/privacy-policy.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>
+  (function () {
+    var d = document.documentElement, lang = 'en';
+    d.classList.add('js');
+    try {
+      var q = new URLSearchParams(location.search).get('lang');
+      var saved = localStorage.getItem('lang');
+      lang = (q === 'vi' || q === 'en') ? q : (saved === 'vi' ? 'vi' : 'en');
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+    } catch (e) {}
+    d.setAttribute('data-lang', lang);
+    d.lang = lang;
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/legal.css">
 </head>
 <body>
-<main>
-<h1>Privacy Policy – ManhThang Games</h1>
-<p class="meta">Developer: ManhThang · Effective date: October 31, 2026</p>
+<div class="backdrop" aria-hidden="true"></div>
 
-<p>This policy explains what information the mobile games listed below (each an "App") collect, how it is used and the choices you have. The Apps do not ask you to create an account and do not ask for your name, email address, phone number, contacts, photos or precise location.</p>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="ManhThang — home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg-brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#ff8a6b"/><stop offset="1" stop-color="#b48cff"/></linearGradient></defs><path d="M16 1.5 29 9v14l-13 7.5L3 23V9z" fill="url(#lg-brand)"/><path d="M10.2 20.6v-9l5.8 5 5.8-5v9" fill="none" stroke="#1b1530" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>ManhThang</span>
+    </a>
+    <div class="nav-tools">
+      <div class="seg" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="vi" aria-pressed="false">VI</button>
+      </div>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle light / dark theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 
-<h2>1. Apps covered by this policy</h2>
-<div class="table-wrap">
-<table>
-  <tr><th>App</th><th>Google Play ID</th><th>Third-party services used (see section 3)</th></tr>
-  <tr><td>Gilded Solitaire: Art Puzzle</td><td>com.manhthang.solitairepicture</td><td>Google AdMob, Google User Messaging Platform, Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Unity LevelPlay (ironSource), Unity Ads, Meta (Facebook SDK), Google Play Billing</td></tr>
-  <tr><td>Lino: Number Path Puzzle</td><td>com.manhthang.numberpuzzle</td><td>Google AdMob, Google User Messaging Platform, Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Unity LevelPlay (ironSource), Unity Ads, Mintegral, Pangle, Google Play Billing</td></tr>
-</table>
+<main class="doc wrap">
+
+<!-- ======================= ENGLISH ======================= -->
+<div lang="en">
+  <span class="kicker">ManhThang · Games</span>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 28 November 2026</p>
+  <p class="intro">This policy explains what information the mobile games published by ManhThang (“we”, “us”) collect, why, who else receives it, and the choices you have. It applies to every ManhThang game that links to this page from its store listing or its settings.</p>
+
+  <ul class="glance">
+    <li><b>No account needed</b><span>Our games never ask for your name, email address or phone number.</span></li>
+    <li><b>Progress stays on your phone</b><span>Levels, coins, items and settings are saved on your device, not on our servers.</span></li>
+    <li><b>Free, supported by ads</b><span>Ad partners use device identifiers to show and measure ads. Where the law requires it, we ask first.</span></li>
+    <li><b>Your choice on ads</b><span>Refuse personalised ads, reset your Advertising ID, or buy “No Ads” to remove banners and interstitials.</span></li>
+    <li><b>Easy to remove</b><span>Uninstall a game to delete what it saved, or email us to delete data our partners hold for us.</span></li>
+  </ul>
+
+  <nav class="toc" aria-label="Contents">
+    <p>Contents</p>
+    <ol>
+      <li><a href="#en-who">Who we are</a></li>
+      <li><a href="#en-device">Information saved on your device</a></li>
+      <li><a href="#en-collect">Information collected while you play</a></li>
+      <li><a href="#en-contact-us">When you contact us</a></li>
+      <li><a href="#en-use">How we use information</a></li>
+      <li><a href="#en-ads">Advertising and your choices</a></li>
+      <li><a href="#en-partners">Our partners</a></li>
+      <li><a href="#en-sharing">Sharing and selling</a></li>
+      <li><a href="#en-retention">How long information is kept</a></li>
+      <li><a href="#en-security">Security</a></li>
+      <li><a href="#en-transfers">International transfers</a></li>
+      <li><a href="#en-children">Children</a></li>
+      <li><a href="#en-rights">Your rights</a></li>
+      <li><a href="#en-changes">Changes to this policy</a></li>
+      <li><a href="#en-contact">Contact</a></li>
+    </ol>
+  </nav>
+
+  <article class="prose">
+    <h2 id="en-who"><span class="no">1.</span>Who we are</h2>
+    <p>ManhThang is an independent game developer based in Vietnam who publishes games on Google Play under the name “ManhThang”. We are responsible for the information described in this policy (the controller, under laws such as the EU General Data Protection Regulation (GDPR) and Vietnam’s Personal Data Protection Law). Ad and measurement partners that use information for their own purposes are also responsible for that use under their own policies (see section 7). Contact: <a href="mailto:lumanhthanggame@gmail.com">lumanhthanggame@gmail.com</a>.</p>
+
+    <h2 id="en-device"><span class="no">2.</span>Information saved on your device</h2>
+    <p>Your game progress (levels, coins, items, boosters, lives), settings, purchases you made and your consent choice are saved inside the game on your device, in some games in encrypted form. We do not receive this data. Uninstalling a game or clearing its data in Android settings deletes it, and progress cannot be recovered afterwards.</p>
+
+    <h2 id="en-collect"><span class="no">3.</span>Information collected while you play</h2>
+    <p>Our games use the partner services listed in section 7. When you play, those services collect some information automatically:</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Type</th><th>Examples</th><th>Why</th></tr>
+        <tr><td>Device identifiers</td><td>Advertising ID, app set ID, app instance and installation IDs from Firebase</td><td>Showing and measuring ads, counting players, preventing fraud</td></tr>
+        <tr><td>Device and app information</td><td>Device model, Android version, language, screen size, network type, game version</td><td>Making the game and ads work on your device, finding compatibility problems</td></tr>
+        <tr><td>Approximate location</td><td>Country or region estimated from your IP address (never GPS)</td><td>Local prices and content, deciding whether consent is needed, ads, fraud prevention</td></tr>
+        <tr><td>Gameplay activity</td><td>Levels started, won or lost, play sessions, boosters and items used, tutorial steps, test group</td><td>Improving the game, tuning difficulty, running A/B tests</td></tr>
+        <tr><td>Ad interactions</td><td>Ads shown or tapped, ad network, ad format, estimated ad revenue</td><td>Delivering and paying for ads, measuring their performance</td></tr>
+        <tr><td>Purchase information</td><td>Item bought, price, currency, Google Play purchase receipt (never your card details)</td><td>Giving you the item, measuring sales and our marketing</td></tr>
+        <tr><td>Install source</td><td>The store or ad campaign that led to the install (install referrer)</td><td>Knowing which of our ads bring new players</td></tr>
+        <tr><td>Crash and diagnostics</td><td>Crash reports, error logs, device state at the time of a crash</td><td>Finding and fixing bugs</td></tr>
+        <tr><td>Consent choice</td><td>Your answer in the consent form, stored as a standard consent string</td><td>Respecting your choice</td></tr>
+      </table>
+    </div>
+    <p><strong>We do not collect</strong> your name, email address (unless you write to us), phone number, contacts, photos, precise GPS location, or any account or password.</p>
+
+    <h2 id="en-contact-us"><span class="no">4.</span>When you contact us</h2>
+    <p>If you use a game’s Feedback or Support button, your email app opens a message to us that may already include a support ticket code, the game version, your Android version, your Advertising ID, your game’s analytics ID, recent game logs and a copy of your save data, so we can find and fix your problem. Nothing is sent unless you press Send, and you can remove any of it before sending. We receive your email address and whatever the message contains.</p>
+
+    <h2 id="en-use"><span class="no">5.</span>How we use information</h2>
+    <ul>
+      <li>To run the game, save your progress and give you the items you buy.</li>
+      <li>To show ads that keep our games free, and to measure them.</li>
+      <li>To understand how players use our games, balance difficulty and test changes (A/B tests and remote settings).</li>
+      <li>To find and fix crashes.</li>
+      <li>To measure which of our own ad campaigns bring players.</li>
+      <li>To prevent fraud and abuse, and to meet legal obligations.</li>
+      <li>To answer you when you contact us.</li>
+    </ul>
+    <p>Depending on the law that applies to you, we rely on: the need to provide the game and the purchases you make; your consent for personalised ads and for ad measurement where consent is required; our legitimate interest in keeping our games working, improving them and showing non-personalised ads, where the law allows it; and legal obligations. Where we rely on consent, you can withdraw it at any time.</p>
+
+    <h2 id="en-ads"><span class="no">6.</span>Advertising and your choices</h2>
+    <ul>
+      <li><strong>Which ads.</strong> Our games show banners, full-screen ads between levels and optional rewarded videos that you choose to watch for a bonus.</li>
+      <li><strong>How ads are chosen.</strong> A mediation service picks which ad network fills each ad slot. The networks receive the information described in section 3 and may use it to choose ads that interest you, limit how often you see the same ad, measure results and prevent fraud.</li>
+      <li><strong>Consent.</strong> In the European Economic Area, the United Kingdom, Switzerland and other places where the law requires it, the game asks for your consent before personalised ads, using Google’s consent tool and the IAB Transparency &amp; Consent Framework. If you say no, you still see ads, but they are not personalised. Some partners may still use limited data for measurement, frequency capping and fraud prevention where the law allows.</li>
+      <li><strong>Changing your mind.</strong> If a game offers “Privacy options” in its settings, you can change your choice there. In any game, clearing its data (Android Settings › Apps › the game › Storage › Clear data) shows the consent form again; note that this also deletes your progress.</li>
+      <li><strong>Android settings.</strong> You can reset or delete your Advertising ID, or opt out of personalised ads, in Settings › Google › Ads (on some phones: Settings › Security &amp; privacy › Privacy › Ads). This applies to all apps on your device.</li>
+      <li><strong>“No Ads” purchase.</strong> Where a game offers it, buying it removes banners and ads between levels in that game. Optional rewarded videos remain available, so the ad services may still run in the background.</li>
+    </ul>
+    <p>To learn how Google uses information from apps that use its services, see <a href="https://policies.google.com/technologies/partner-sites">this Google page</a>.</p>
+
+    <h2 id="en-partners"><span class="no">7.</span>Our partners</h2>
+    <p>These are the services our games use as of the date above. Each game uses only some of them.</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Partner</th><th>What it does in our games</th><th>Their privacy policy</th></tr>
+        <tr><td>Google AdMob</td><td>Ad network</td><td><a href="https://policies.google.com/technologies/ads">Google: how ads use information</a></td></tr>
+        <tr><td>Google User Messaging Platform</td><td>Asks for and stores your ad consent</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+        <tr><td>Unity LevelPlay (ironSource), including ironSource Ads and Ad Quality</td><td>Ad mediation, ad network, checking ad quality</td><td rowspan="2"><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player &amp; App User Privacy Policy</a></td></tr>
+        <tr><td>Unity Ads</td><td>Ad network</td></tr>
+        <tr><td>Mintegral</td><td>Ad network</td><td><a href="https://www.mintegral.com/en/privacy">Mintegral Privacy Policy</a></td></tr>
+        <tr><td>Pangle</td><td>Ad network</td><td><a href="https://www.pangleglobal.com/privacy">Pangle Privacy Policy</a></td></tr>
+        <tr><td>Tenjin</td><td>Install attribution and measuring ad revenue and purchases</td><td><a href="https://tenjin.com/privacy/">Tenjin Privacy Policy</a></td></tr>
+        <tr><td>Meta (Facebook SDK)</td><td>Measuring whether our ads on Facebook and Instagram lead to installs and play (game opens, milestones, purchases). Only where no consent is required or after you agree.</td><td><a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></td></tr>
+        <tr><td>Google Firebase: Analytics, Crashlytics, Remote Config, A/B Testing</td><td>Game statistics, crash reports, remote settings and experiments</td><td><a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></td></tr>
+        <tr><td>Google Play: Billing, In-App Review</td><td>Purchases and the in-game rating prompt</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+      </table>
+    </div>
+
+    <h2 id="en-sharing"><span class="no">8.</span>Sharing and selling</h2>
+    <p>We do not sell your information for money. Information goes to the partners in section 7 so they can provide their services; ad and measurement partners may also use it for their own purposes, such as personalising ads, as their policies describe. Some US state laws call this “sharing” for targeted advertising; section 13 explains how to opt out. We may also disclose information if the law requires it or to protect our users and games. If a game is transferred to another developer, this policy continues to apply to information collected before the transfer.</p>
+
+    <h2 id="en-retention"><span class="no">9.</span>How long information is kept</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Information</th><th>Kept for</th></tr>
+        <tr><td>Progress, settings and consent choice on your device</td><td>Until you uninstall the game or clear its data</td></tr>
+        <tr><td>Game statistics (Firebase Analytics)</td><td>Up to 14 months for event-level data; summary reports that do not identify you may be kept longer</td></tr>
+        <tr><td>Crash reports (Firebase Crashlytics)</td><td>90 days</td></tr>
+        <tr><td>Ad, attribution and measurement data</td><td>As set out in each partner’s policy</td></tr>
+        <tr><td>Emails you send us</td><td>As long as needed to handle your request</td></tr>
+      </table>
+    </div>
+
+    <h2 id="en-security"><span class="no">10.</span>Security</h2>
+    <p>Our partners send data over encrypted connections (HTTPS) and store it on their secured systems. Access to our dashboards is limited to the developer. No system is perfectly secure, so we only use the information we need.</p>
+
+    <h2 id="en-transfers"><span class="no">11.</span>International transfers</h2>
+    <p>Our partners operate worldwide, including in the United States, Singapore, China and the European Union, so information may be processed outside your country. They protect transfers with safeguards such as standard contractual clauses, as described in their policies.</p>
+
+    <h2 id="en-children"><span class="no">12.</span>Children</h2>
+    <p>Our games are not directed at children under 13, and we do not knowingly collect personal information from them. If you are under the age at which you can consent on your own in your country, please ask a parent or guardian before playing. If you believe a child has given us information, contact us and we will delete it.</p>
+
+    <h2 id="en-rights"><span class="no">13.</span>Your rights</h2>
+    <p>Depending on where you live, you may have the right to be informed, to access, correct or delete your information, to restrict or object to its use, to receive a copy of it, to withdraw consent, and to complain to a data protection authority.</p>
+    <ul>
+      <li><strong>European Economic Area, United Kingdom, Switzerland:</strong> you have the GDPR rights above, including objecting to processing based on legitimate interests, and can complain to your local supervisory authority.</li>
+      <li><strong>California and other US states:</strong> you can opt out of targeted advertising and “sharing” by refusing personalised ads in the game’s consent form where shown, and by deleting your Advertising ID or opting out of personalised ads in Android settings (section 6). We do not use sensitive personal information to infer characteristics about you.</li>
+      <li><strong>Vietnam:</strong> under the Personal Data Protection Law, you can ask to access, correct, delete or restrict your data and withdraw your consent. We handle requests within the time limits the law sets.</li>
+    </ul>
+    <p><strong>How to make a request:</strong> email <a href="mailto:lumanhthanggame@gmail.com">lumanhthanggame@gmail.com</a> with the game’s name and what you would like us to do. Our games have no accounts, so include anything that helps us find your data: the support ticket code from the game’s feedback email if you have one, your device model and roughly when you played. We acknowledge requests promptly, complete them within the time the law that applies to you allows and within 30 days at the latest, and ask our partners to delete data they hold for us where we can identify it.</p>
+    <p><strong>Quickest options:</strong> uninstall the game to delete what it saved; delete your Advertising ID in Android settings to break the link with past ad data.</p>
+
+    <h2 id="en-changes"><span class="no">14.</span>Changes to this policy</h2>
+    <p>We update this policy when our games, our partners or the law change. The date at the top shows the current version. If a change is significant, we will also mention it in the game or in its release notes.</p>
+
+    <div class="contact-card" id="en-contact">
+      <h2><span class="no">15.</span>Contact</h2>
+      <p>ManhThang · Vietnam</p>
+      <p>Email: <a href="mailto:lumanhthanggame@gmail.com">lumanhthanggame@gmail.com</a></p>
+      <p>Looking for our utility apps? They have their own policy: <a href="apps-privacy-policy.html">Privacy Policy – ManhThang Apps</a>.</p>
+    </div>
+  </article>
 </div>
-<p>Other apps published by ManhThang have their own privacy policy, linked from their Google Play page.</p>
 
-<h2>2. Information stored on your device</h2>
-<p>Your game progress (for example levels, in-game currency, items, settings and purchases) is saved locally on your device. It is not sent to us. Uninstalling an App or clearing its data deletes it.</p>
+<!-- ======================= TIẾNG VIỆT ======================= -->
+<div lang="vi">
+  <span class="kicker">ManhThang · Game</span>
+  <h1>Chính sách quyền riêng tư</h1>
+  <p class="updated">Cập nhật lần cuối: 28/11/2026</p>
+  <p class="intro">Chính sách này giải thích các game mobile do ManhThang (“chúng tôi”) phát hành thu thập thông tin gì, để làm gì, những ai khác nhận thông tin đó, và bạn có những lựa chọn nào. Chính sách áp dụng cho mọi game của ManhThang có dẫn liên kết tới trang này từ trang cửa hàng hoặc phần cài đặt trong game.</p>
 
-<h2>3. Information collected by third-party services</h2>
-<p>The Apps use the following services. They collect some information automatically when you use an App, as described in their own privacy policies. Section 1 shows which App uses which service.</p>
-<div class="table-wrap">
-<table>
-  <tr><th>Service</th><th>Purpose</th><th>Information collected</th></tr>
-  <tr><td>Google AdMob</td><td>Showing ads and measuring them, preventing ad fraud</td><td>Advertising ID and app set ID, IP address (used to estimate general location), device and app information, ad interactions</td></tr>
-  <tr><td>Google User Messaging Platform</td><td>Asking for and storing your ad consent choices where required by law</td><td>Your consent choices, device information</td></tr>
-  <tr><td>Firebase Analytics (Google Analytics for Firebase)</td><td>Understanding how a game is played so we can improve it</td><td>App instance ID, Advertising ID, device and app information, in-game events (for example levels started and finished, items used, purchases made)</td></tr>
-  <tr><td>Firebase Crashlytics</td><td>Finding and fixing crashes</td><td>Crash reports and diagnostic data, device and app information, Crashlytics installation ID</td></tr>
-  <tr><td>Firebase Remote Config</td><td>Adjusting game settings without an app update</td><td>App instance ID, device and app information</td></tr>
-  <tr><td>Unity LevelPlay (ironSource) and Unity Ads</td><td>Choosing which ad network shows an ad, showing ads and measuring them, preventing ad fraud</td><td>Advertising ID, IP address (used to estimate general location), device and app information, ad interactions</td></tr>
-  <tr><td>Mintegral and Pangle</td><td>Showing ads through LevelPlay and measuring them, preventing ad fraud</td><td>Advertising ID, IP address, device and app information, ad interactions</td></tr>
-  <tr><td>Meta (Facebook SDK)</td><td>Measuring whether our ads on Facebook and Instagram led to installs and play</td><td>Advertising ID, device and app information, app opens, reaching a game milestone, purchases made (item and price). Only sent where no consent is required or after you agree.</td></tr>
-  <tr><td>Google Play Billing</td><td>Processing optional in-app purchases</td><td>Purchases are handled by Google Play. We do not receive your payment card details.</td></tr>
-</table>
+  <ul class="glance">
+    <li><b>Không cần tài khoản</b><span>Game không bao giờ hỏi tên, email hay số điện thoại của bạn.</span></li>
+    <li><b>Tiến độ nằm trên máy bạn</b><span>Màn chơi, xu, vật phẩm và cài đặt được lưu trên thiết bị, không lưu trên máy chủ của chúng tôi.</span></li>
+    <li><b>Miễn phí nhờ quảng cáo</b><span>Đối tác quảng cáo dùng mã nhận dạng thiết bị để hiện và đo quảng cáo. Ở nơi luật yêu cầu, chúng tôi hỏi bạn trước.</span></li>
+    <li><b>Bạn chọn về quảng cáo</b><span>Từ chối quảng cáo cá nhân hoá, đặt lại mã quảng cáo, hoặc mua “Bỏ quảng cáo” để tắt banner và quảng cáo chen giữa.</span></li>
+    <li><b>Xoá dễ dàng</b><span>Gỡ game để xoá dữ liệu game đã lưu, hoặc email cho chúng tôi để xoá dữ liệu đối tác đang giữ cho chúng tôi.</span></li>
+  </ul>
+
+  <nav class="toc" aria-label="Mục lục">
+    <p>Mục lục</p>
+    <ol>
+      <li><a href="#vi-who">Chúng tôi là ai</a></li>
+      <li><a href="#vi-device">Thông tin lưu trên thiết bị</a></li>
+      <li><a href="#vi-collect">Thông tin thu thập khi bạn chơi</a></li>
+      <li><a href="#vi-contact-us">Khi bạn liên hệ với chúng tôi</a></li>
+      <li><a href="#vi-use">Mục đích sử dụng thông tin</a></li>
+      <li><a href="#vi-ads">Quảng cáo và lựa chọn của bạn</a></li>
+      <li><a href="#vi-partners">Đối tác của chúng tôi</a></li>
+      <li><a href="#vi-sharing">Chia sẻ và bán dữ liệu</a></li>
+      <li><a href="#vi-retention">Thời gian lưu giữ</a></li>
+      <li><a href="#vi-security">Bảo mật</a></li>
+      <li><a href="#vi-transfers">Chuyển dữ liệu ra nước ngoài</a></li>
+      <li><a href="#vi-children">Trẻ em</a></li>
+      <li><a href="#vi-rights">Quyền của bạn</a></li>
+      <li><a href="#vi-changes">Thay đổi chính sách</a></li>
+      <li><a href="#vi-contact">Liên hệ</a></li>
+    </ol>
+  </nav>
+
+  <article class="prose">
+    <h2 id="vi-who"><span class="no">1.</span>Chúng tôi là ai</h2>
+    <p>ManhThang là nhà phát triển game độc lập tại Việt Nam, phát hành game trên Google Play dưới tên “ManhThang”. Chúng tôi chịu trách nhiệm về các thông tin nêu trong chính sách này (là bên kiểm soát dữ liệu theo các luật như Quy định chung về bảo vệ dữ liệu của EU (GDPR) và Luật Bảo vệ dữ liệu cá nhân của Việt Nam). Các đối tác quảng cáo và đo lường dùng thông tin cho mục đích riêng của họ cũng chịu trách nhiệm về việc đó theo chính sách của họ (xem mục 7). Liên hệ: <a href="mailto:lumanhthanggame@gmail.com">lumanhthanggame@gmail.com</a>.</p>
+
+    <h2 id="vi-device"><span class="no">2.</span>Thông tin lưu trên thiết bị</h2>
+    <p>Tiến độ chơi (màn chơi, xu, vật phẩm, trợ giúp, mạng), cài đặt, các giao dịch đã mua và lựa chọn đồng ý của bạn được lưu bên trong game trên thiết bị, ở một số game dưới dạng mã hoá. Chúng tôi không nhận những dữ liệu này. Gỡ game hoặc xoá dữ liệu game trong cài đặt Android sẽ xoá chúng, và tiến độ không thể khôi phục sau đó.</p>
+
+    <h2 id="vi-collect"><span class="no">3.</span>Thông tin thu thập khi bạn chơi</h2>
+    <p>Game của chúng tôi dùng các dịch vụ đối tác ở mục 7. Khi bạn chơi, các dịch vụ này tự động thu thập một số thông tin:</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Loại</th><th>Ví dụ</th><th>Để làm gì</th></tr>
+        <tr><td>Mã nhận dạng thiết bị</td><td>Mã nhận dạng quảng cáo, mã nhóm ứng dụng (app set ID), mã cài đặt và mã phiên bản ứng dụng của Firebase</td><td>Hiện và đo quảng cáo, đếm số người chơi, chống gian lận</td></tr>
+        <tr><td>Thông tin thiết bị và ứng dụng</td><td>Dòng máy, phiên bản Android, ngôn ngữ, kích thước màn hình, loại mạng, phiên bản game</td><td>Để game và quảng cáo chạy đúng trên máy bạn, tìm lỗi tương thích</td></tr>
+        <tr><td>Vị trí gần đúng</td><td>Quốc gia hoặc khu vực ước tính từ địa chỉ IP (không bao giờ dùng GPS)</td><td>Giá và nội dung theo khu vực, xác định có cần xin đồng ý không, quảng cáo, chống gian lận</td></tr>
+        <tr><td>Hoạt động trong game</td><td>Màn bắt đầu, thắng hoặc thua, phiên chơi, trợ giúp và vật phẩm đã dùng, các bước hướng dẫn, nhóm thử nghiệm</td><td>Cải thiện game, cân độ khó, chạy thử nghiệm A/B</td></tr>
+        <tr><td>Tương tác với quảng cáo</td><td>Quảng cáo đã hiện hoặc được bấm, mạng quảng cáo, định dạng, doanh thu quảng cáo ước tính</td><td>Phân phối và thanh toán quảng cáo, đo hiệu quả</td></tr>
+        <tr><td>Thông tin giao dịch mua</td><td>Vật phẩm đã mua, giá, đơn vị tiền, biên nhận giao dịch của Google Play (không bao giờ có thông tin thẻ)</td><td>Trao vật phẩm cho bạn, đo doanh số và hiệu quả quảng bá</td></tr>
+        <tr><td>Nguồn cài đặt</td><td>Cửa hàng hoặc chiến dịch quảng cáo dẫn tới lượt cài (install referrer)</td><td>Biết quảng cáo nào của chúng tôi mang lại người chơi mới</td></tr>
+        <tr><td>Sự cố và chẩn đoán</td><td>Báo cáo lỗi treo, nhật ký lỗi, trạng thái thiết bị lúc xảy ra lỗi</td><td>Tìm và sửa lỗi</td></tr>
+        <tr><td>Lựa chọn đồng ý</td><td>Câu trả lời của bạn trong bảng xin đồng ý, lưu dưới dạng chuỗi đồng ý theo chuẩn chung</td><td>Tôn trọng lựa chọn của bạn</td></tr>
+      </table>
+    </div>
+    <p><strong>Chúng tôi không thu thập</strong> tên, email (trừ khi bạn viết thư cho chúng tôi), số điện thoại, danh bạ, ảnh, vị trí GPS chính xác, hay bất kỳ tài khoản hoặc mật khẩu nào.</p>
+
+    <h2 id="vi-contact-us"><span class="no">4.</span>Khi bạn liên hệ với chúng tôi</h2>
+    <p>Khi bạn bấm nút Góp ý hoặc Hỗ trợ trong game, ứng dụng email sẽ mở sẵn một thư gửi chúng tôi, có thể kèm mã hỗ trợ, phiên bản game, phiên bản Android, mã nhận dạng quảng cáo, mã thống kê của game, nhật ký gần đây của game và bản sao dữ liệu lưu, để chúng tôi tìm và sửa lỗi cho bạn. Không có gì được gửi đi cho tới khi bạn bấm Gửi, và bạn có thể xoá bớt bất kỳ phần nào trước khi gửi. Chúng tôi nhận địa chỉ email của bạn và nội dung trong thư.</p>
+
+    <h2 id="vi-use"><span class="no">5.</span>Mục đích sử dụng thông tin</h2>
+    <ul>
+      <li>Vận hành game, lưu tiến độ và trao vật phẩm bạn mua.</li>
+      <li>Hiện quảng cáo để game được miễn phí, và đo hiệu quả quảng cáo.</li>
+      <li>Hiểu người chơi dùng game ra sao, cân độ khó và thử nghiệm thay đổi (thử nghiệm A/B và cài đặt từ xa).</li>
+      <li>Tìm và sửa lỗi treo.</li>
+      <li>Đo xem chiến dịch quảng cáo nào của chúng tôi mang lại người chơi.</li>
+      <li>Chống gian lận, lạm dụng và thực hiện nghĩa vụ pháp lý.</li>
+      <li>Trả lời khi bạn liên hệ.</li>
+    </ul>
+    <p>Tuỳ theo luật áp dụng với bạn, chúng tôi dựa trên: việc cần thiết để cung cấp game và các giao dịch bạn mua; sự đồng ý của bạn với quảng cáo cá nhân hoá và đo lường quảng cáo ở nơi luật yêu cầu phải có đồng ý; lợi ích chính đáng của chúng tôi trong việc giữ game chạy tốt, cải thiện game và hiện quảng cáo không cá nhân hoá, khi luật cho phép; và nghĩa vụ pháp lý. Khi dựa trên sự đồng ý, bạn có thể rút lại bất cứ lúc nào.</p>
+
+    <h2 id="vi-ads"><span class="no">6.</span>Quảng cáo và lựa chọn của bạn</h2>
+    <ul>
+      <li><strong>Loại quảng cáo.</strong> Game hiện banner, quảng cáo toàn màn hình giữa các màn chơi và video có thưởng mà bạn tự chọn xem để nhận quà.</li>
+      <li><strong>Cách chọn quảng cáo.</strong> Một dịch vụ điều phối (mediation) chọn mạng quảng cáo cho từng vị trí. Các mạng quảng cáo nhận những thông tin nêu ở mục 3 và có thể dùng để chọn quảng cáo hợp với bạn, giới hạn số lần bạn thấy cùng một quảng cáo, đo kết quả và chống gian lận.</li>
+      <li><strong>Xin đồng ý.</strong> Ở Khu vực kinh tế châu Âu, Vương quốc Anh, Thuỵ Sĩ và những nơi khác luật yêu cầu, game hỏi bạn trước khi hiện quảng cáo cá nhân hoá, bằng công cụ xin đồng ý của Google và Khung minh bạch và đồng ý của IAB. Nếu bạn từ chối, bạn vẫn thấy quảng cáo nhưng không được cá nhân hoá. Một số đối tác vẫn có thể dùng dữ liệu hạn chế để đo lường, giới hạn tần suất và chống gian lận khi luật cho phép.</li>
+      <li><strong>Đổi ý.</strong> Nếu game có mục “Tuỳ chọn quyền riêng tư” trong cài đặt, bạn đổi lựa chọn ở đó. Với mọi game, xoá dữ liệu game (Cài đặt Android › Ứng dụng › tên game › Bộ nhớ › Xoá dữ liệu) sẽ làm bảng xin đồng ý hiện lại; lưu ý việc này cũng xoá tiến độ của bạn.</li>
+      <li><strong>Cài đặt Android.</strong> Bạn có thể đặt lại hoặc xoá mã nhận dạng quảng cáo, hoặc tắt quảng cáo cá nhân hoá, trong Cài đặt › Google › Quảng cáo (một số máy: Cài đặt › Bảo mật và quyền riêng tư › Quyền riêng tư › Quảng cáo). Cài đặt này áp dụng cho mọi ứng dụng trên máy.</li>
+      <li><strong>Gói “Bỏ quảng cáo”.</strong> Ở game có gói này, mua gói sẽ tắt banner và quảng cáo giữa các màn trong game đó. Video có thưởng vẫn còn để bạn tự chọn xem, nên dịch vụ quảng cáo có thể vẫn chạy ngầm.</li>
+    </ul>
+    <p>Để biết Google dùng thông tin từ các ứng dụng sử dụng dịch vụ của Google như thế nào, xem <a href="https://policies.google.com/technologies/partner-sites?hl=vi">trang này của Google</a>.</p>
+
+    <h2 id="vi-partners"><span class="no">7.</span>Đối tác của chúng tôi</h2>
+    <p>Đây là các dịch vụ game của chúng tôi đang dùng tính tới ngày ở đầu trang. Mỗi game chỉ dùng một phần trong số này.</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Đối tác</th><th>Vai trò trong game</th><th>Chính sách quyền riêng tư của họ</th></tr>
+        <tr><td>Google AdMob</td><td>Mạng quảng cáo</td><td><a href="https://policies.google.com/technologies/ads?hl=vi">Google: cách quảng cáo dùng thông tin</a></td></tr>
+        <tr><td>Google User Messaging Platform</td><td>Xin và lưu lựa chọn đồng ý quảng cáo của bạn</td><td><a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a></td></tr>
+        <tr><td>Unity LevelPlay (ironSource), gồm ironSource Ads và Ad Quality</td><td>Điều phối quảng cáo, mạng quảng cáo, kiểm tra chất lượng quảng cáo</td><td rowspan="2"><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Chính sách quyền riêng tư cho người chơi và người dùng ứng dụng của Unity</a></td></tr>
+        <tr><td>Unity Ads</td><td>Mạng quảng cáo</td></tr>
+        <tr><td>Mintegral</td><td>Mạng quảng cáo</td><td><a href="https://www.mintegral.com/en/privacy">Chính sách quyền riêng tư của Mintegral</a></td></tr>
+        <tr><td>Pangle</td><td>Mạng quảng cáo</td><td><a href="https://www.pangleglobal.com/privacy">Chính sách quyền riêng tư của Pangle</a></td></tr>
+        <tr><td>Tenjin</td><td>Xác định nguồn cài đặt, đo doanh thu quảng cáo và giao dịch mua</td><td><a href="https://tenjin.com/privacy/">Chính sách quyền riêng tư của Tenjin</a></td></tr>
+        <tr><td>Meta (Facebook SDK)</td><td>Đo xem quảng cáo của chúng tôi trên Facebook và Instagram có mang lại lượt cài và lượt chơi không (mở game, cột mốc, giao dịch mua). Chỉ chạy ở nơi không cần xin đồng ý hoặc sau khi bạn đồng ý.</td><td><a href="https://www.facebook.com/privacy/policy/">Chính sách quyền riêng tư của Meta</a></td></tr>
+        <tr><td>Google Firebase: Analytics, Crashlytics, Remote Config, A/B Testing</td><td>Thống kê game, báo cáo lỗi treo, cài đặt từ xa và thử nghiệm</td><td><a href="https://firebase.google.com/support/privacy">Quyền riêng tư và bảo mật trong Firebase</a></td></tr>
+        <tr><td>Google Play: Billing, In-App Review</td><td>Mua trong game và lời mời đánh giá trong game</td><td><a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a></td></tr>
+      </table>
+    </div>
+
+    <h2 id="vi-sharing"><span class="no">8.</span>Chia sẻ và bán dữ liệu</h2>
+    <p>Chúng tôi không bán thông tin của bạn để lấy tiền. Thông tin được chuyển tới các đối tác ở mục 7 để họ cung cấp dịch vụ; đối tác quảng cáo và đo lường cũng có thể dùng thông tin cho mục đích riêng, như cá nhân hoá quảng cáo, theo chính sách của họ. Luật một số bang của Hoa Kỳ gọi việc này là “chia sẻ” cho quảng cáo nhắm mục tiêu; mục 13 hướng dẫn cách từ chối. Chúng tôi cũng có thể cung cấp thông tin khi pháp luật yêu cầu hoặc để bảo vệ người chơi và game. Nếu một game được chuyển giao cho nhà phát triển khác, chính sách này vẫn áp dụng với thông tin đã thu thập trước khi chuyển giao.</p>
+
+    <h2 id="vi-retention"><span class="no">9.</span>Thời gian lưu giữ</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Thông tin</th><th>Giữ trong bao lâu</th></tr>
+        <tr><td>Tiến độ, cài đặt và lựa chọn đồng ý trên thiết bị</td><td>Tới khi bạn gỡ game hoặc xoá dữ liệu game</td></tr>
+        <tr><td>Thống kê game (Firebase Analytics)</td><td>Tối đa 14 tháng với dữ liệu theo từng sự kiện; báo cáo tổng hợp không nhận diện bạn có thể giữ lâu hơn</td></tr>
+        <tr><td>Báo cáo lỗi treo (Firebase Crashlytics)</td><td>90 ngày</td></tr>
+        <tr><td>Dữ liệu quảng cáo, nguồn cài đặt và đo lường</td><td>Theo chính sách của từng đối tác</td></tr>
+        <tr><td>Email bạn gửi cho chúng tôi</td><td>Chừng nào còn cần để xử lý yêu cầu của bạn</td></tr>
+      </table>
+    </div>
+
+    <h2 id="vi-security"><span class="no">10.</span>Bảo mật</h2>
+    <p>Các đối tác gửi dữ liệu qua kết nối mã hoá (HTTPS) và lưu trên hệ thống được bảo vệ của họ. Chỉ nhà phát triển truy cập được các bảng điều khiển của chúng tôi. Không hệ thống nào an toàn tuyệt đối, nên chúng tôi chỉ dùng những thông tin cần thiết.</p>
+
+    <h2 id="vi-transfers"><span class="no">11.</span>Chuyển dữ liệu ra nước ngoài</h2>
+    <p>Đối tác của chúng tôi hoạt động trên toàn cầu, gồm Hoa Kỳ, Singapore, Trung Quốc và Liên minh châu Âu, nên thông tin có thể được xử lý ngoài quốc gia của bạn. Họ bảo vệ việc chuyển dữ liệu bằng các biện pháp như điều khoản hợp đồng mẫu, như mô tả trong chính sách của họ.</p>
+
+    <h2 id="vi-children"><span class="no">12.</span>Trẻ em</h2>
+    <p>Game của chúng tôi không hướng tới trẻ em dưới 13 tuổi, và chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Nếu bạn chưa đủ tuổi để tự đồng ý theo luật nước bạn, hãy hỏi cha mẹ hoặc người giám hộ trước khi chơi. Nếu bạn cho rằng một trẻ em đã cung cấp thông tin cho chúng tôi, hãy liên hệ để chúng tôi xoá.</p>
+
+    <h2 id="vi-rights"><span class="no">13.</span>Quyền của bạn</h2>
+    <p>Tuỳ nơi bạn sống, bạn có thể có quyền được biết, được truy cập, chỉnh sửa hoặc xoá thông tin, hạn chế hoặc phản đối việc sử dụng, nhận bản sao thông tin, rút lại sự đồng ý, và khiếu nại tới cơ quan bảo vệ dữ liệu.</p>
+    <ul>
+      <li><strong>Khu vực kinh tế châu Âu, Vương quốc Anh, Thuỵ Sĩ:</strong> bạn có các quyền theo GDPR nêu trên, gồm cả quyền phản đối việc xử lý dựa trên lợi ích chính đáng, và có thể khiếu nại tới cơ quan giám sát tại nơi bạn sống.</li>
+      <li><strong>California và các bang khác của Hoa Kỳ:</strong> bạn có thể từ chối quảng cáo nhắm mục tiêu và việc “chia sẻ” bằng cách từ chối quảng cáo cá nhân hoá trong bảng xin đồng ý của game (nếu có), và xoá mã nhận dạng quảng cáo hoặc tắt quảng cáo cá nhân hoá trong cài đặt Android (mục 6). Chúng tôi không dùng thông tin cá nhân nhạy cảm để suy đoán đặc điểm của bạn.</li>
+      <li><strong>Việt Nam:</strong> theo Luật Bảo vệ dữ liệu cá nhân, bạn có thể yêu cầu truy cập, chỉnh sửa, xoá hoặc hạn chế xử lý dữ liệu và rút lại sự đồng ý. Chúng tôi xử lý yêu cầu trong thời hạn pháp luật quy định.</li>
+    </ul>
+    <p><strong>Cách gửi yêu cầu:</strong> email tới <a href="mailto:lumanhthanggame@gmail.com">lumanhthanggame@gmail.com</a>, ghi tên game và điều bạn muốn chúng tôi làm. Game không có tài khoản, nên hãy ghi thêm những gì giúp chúng tôi tìm ra dữ liệu của bạn: mã hỗ trợ trong thư góp ý của game (nếu có), dòng máy và khoảng thời gian bạn đã chơi. Chúng tôi xác nhận yêu cầu sớm, hoàn tất trong thời hạn luật áp dụng cho bạn cho phép và chậm nhất là 30 ngày, đồng thời đề nghị đối tác xoá dữ liệu họ giữ cho chúng tôi khi xác định được.</p>
+    <p><strong>Cách nhanh nhất:</strong> gỡ game để xoá dữ liệu game đã lưu; xoá mã nhận dạng quảng cáo trong cài đặt Android để cắt liên kết với dữ liệu quảng cáo trước đó.</p>
+
+    <h2 id="vi-changes"><span class="no">14.</span>Thay đổi chính sách</h2>
+    <p>Chúng tôi cập nhật chính sách khi game, đối tác hoặc pháp luật thay đổi. Ngày ở đầu trang cho biết phiên bản hiện tại. Nếu thay đổi quan trọng, chúng tôi sẽ thông báo thêm trong game hoặc trong ghi chú phát hành.</p>
+
+    <div class="contact-card" id="vi-contact">
+      <h2><span class="no">15.</span>Liên hệ</h2>
+      <p>ManhThang · Việt Nam</p>
+      <p>Email: <a href="mailto:lumanhthanggame@gmail.com">lumanhthanggame@gmail.com</a></p>
+      <p>Bạn tìm chính sách cho ứng dụng tiện ích? Ứng dụng có chính sách riêng: <a href="apps-privacy-policy.html">Chính sách quyền riêng tư – Ứng dụng ManhThang</a>.</p>
+    </div>
+  </article>
 </div>
-<p>Privacy policies: <a href="https://policies.google.com/privacy">Google</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a> · <a href="https://firebase.google.com/support/privacy">Firebase</a> · <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity (LevelPlay, Unity Ads)</a> · <a href="https://www.mintegral.com/en/privacy">Mintegral</a> · <a href="https://www.pangleglobal.com/privacy">Pangle</a> · <a href="https://www.facebook.com/privacy/policy/">Meta</a>.</p>
 
-<h2>4. Ads and your choices</h2>
-<p>The Apps are free and show ads. If you are in a region where consent is required (such as the European Economic Area, the United Kingdom or Switzerland), an App asks for your consent before showing personalised ads, and you can change your choice later. On any Android device you can reset or delete your Advertising ID, or opt out of personalised ads, in your device settings (Settings › Google › Ads, or Settings › Security &amp; privacy › Privacy › Ads). Where an App offers an optional "No Ads" purchase, buying it removes interstitial and banner ads in that App.</p>
-
-<h2>5. How long information is kept</h2>
-<p>Information collected by the services above is kept according to each provider's retention policies (for example, Google Analytics event data is kept for a limited period set in our project settings, and Crashlytics crash reports are kept for 90 days).</p>
-
-<h2>6. Sharing</h2>
-<p>We do not sell your personal information. Information is processed by the service providers listed above on our behalf, or as described in their policies, and may be disclosed if required by law.</p>
-
-<h2>7. Children</h2>
-<p>The Apps are not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided information through an App, contact us and we will help delete it.</p>
-
-<h2>8. Your rights and deleting data</h2>
-<p>Depending on where you live (for example under the GDPR or the CCPA), you may have the right to access, correct or delete personal information, or to object to its processing. Because the Apps have no accounts, the simplest way to remove the data on your device is to uninstall the App. To ask us to delete analytics or crash data collected from your device, email us and tell us which App you use. This data is not linked to your name, so we may ask for details that help us find it (such as your device model and the date you played).</p>
-
-<h2>9. Security</h2>
-<p>Information sent by the services above is encrypted in transit (HTTPS).</p>
-
-<h2>10. Changes</h2>
-<p>We may update this policy, for example when an App is added or starts using a different service. The new version will be posted on this page with a new effective date.</p>
-
-<h2>11. Contact</h2>
-<p>ManhThang – email: <a href="mailto:lumanhthanggame@gmail.com">lumanhthanggame@gmail.com</a></p>
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 ManhThang</span>
+    <nav aria-label="Legal">
+      <a href="./"><span lang="en">Home</span><span lang="vi">Trang chủ</span></a>
+      <a href="privacy-policy.html"><span lang="en">Privacy Policy — Games</span><span lang="vi">Chính sách quyền riêng tư — Game</span></a>
+      <a href="apps-privacy-policy.html"><span lang="en">Privacy Policy — Apps</span><span lang="vi">Chính sách quyền riêng tư — Ứng dụng</span></a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>
